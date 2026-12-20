@@ -1,0 +1,103 @@
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amssymb,mathtools}
+\usepackage[expansion=false]{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings,calc}
+\definecolor{ocean}{RGB}{0,94,141}
+\definecolor{ember}{RGB}{175,65,21}
+\definecolor{leaf}{RGB}{0,111,94}
+\definecolor{ink}{RGB}{28,48,60}
+\usepackage[unicode,colorlinks,linkcolor=ocean,citecolor=leaf,urlcolor=ocean]{hyperref}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\X}{\mathcal X}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Dt}{\mathcal D}
+\newcommand{\iu}{\mathrm i}
+\newcommand{\mapB}{\mathcal B}
+\newcommand{\mapR}{\mathcal R}
+\newcommand{\linepol}{\mathcal L}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Div}{div}
+\DeclareMathOperator{\sgn}{sgn}
+\DeclareMathOperator{\diag}{diag}
+\newcommand{\topic}[1]{\par\smallskip\noindent\textbf{#1.}\enspace\ignorespaces}
+\tikzset{
+  every picture/.style={>=Stealth,line cap=round,line join=round,font=\small},
+  flow/.style={ocean,thick,postaction={decorate},decoration={markings,
+    mark=at position #1 with {\arrow{Stealth[length=4.6pt,width=3.4pt]}}}},
+  flow/.default=.55,
+  guide/.style={black!55,densely dashed,thin},
+  axes/.style={ink,thin,->},
+  secant/.style={ember,thick}
+}
+\title[The Hausdorff cyclicity of \(DH_5\) is two]%
+{The Hausdorff cyclicity of \(DH_5\) is two}
+\author{Haibo Lu}
+\newcommand{\affiliation}{Shanghai Institute of Technology}
+\newcommand{\paperdate}{20 December 2026}
+% Keep the affiliation and date with the author's name on the first page.
+\makeatletter
+\renewcommand{\@setauthors}{%
+  \begin{center}
+    \authors\par
+    {\small\itshape\affiliation\par}
+    {\small\paperdate\par}
+  \end{center}}
+\makeatother
+\hypersetup{
+  pdftitle={The Hausdorff cyclicity of DH\unichar{"2085} is two},
+  pdfauthor={\authors},
+  pdfinfo={Affiliation={\affiliation},Date={\paperdate}},
+  pdfsubject={Hausdorff cyclicity, analytic perturbations and rotation of planar quadratic vector fields}}
+\begin{document}
+\begin{abstract}
+For the quadratic field \(\dot x=xy,\ \dot y=y(y-1)\), the line of
+equilibria and the upper semicircle at infinity bound a region containing
+a source. We prove that at most two limit cycles of a nearby quadratic
+field can approximate this entire boundary in Hausdorff distance,
+counting multiplicities. Two occur. Along any fixed real analytic
+curve through this field in coefficient space the eventual bound is one.
+We follow a coexisting pair under rotation of the velocity vectors
+from a fold to a singular limiting curve. Write \(W\) for the angle
+between these events and \(\eps\) for the absolute ratio of imaginary
+to real parts at the enclosed focus. We prove that the limit
+superior of \(\eps\log W\) is \(-\pi\) as the fields with pairs
+approach the given field.
+For cycles approaching the entire boundary, a multiplier of at least
+one requires an exponentially small, nonzero violation of an
+invariant-line condition.
+\end{abstract}
+\maketitle
+\input{introduction}
+\input{geometry}
+\input{rotation}
+\input{passage}
+\input{infinity}
+\input{cubic}
+\input{line}
+\input{comparison}
+\input{examples}
+\appendix
+\input{projection}
+
+\topic{Declaration of AI use}
+OpenAI GPT-6.3 Astra was used to assist with developing the mathematical
+arguments, checking symbolic computations, and drafting and editing the
+manuscript. The author takes responsibility for the mathematical claims
+and the final content.
+
+\input{literature}
+\end{document}

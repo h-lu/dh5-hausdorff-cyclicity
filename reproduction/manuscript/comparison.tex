@@ -1,0 +1,368 @@
+\section{The two possible compensations for contraction}\label{sec:comparison}
+
+We finish the proof of Proposition~\ref{prop:key} when \(q=1\).
+In \eqref{eq:centralsaddle} the orbit passes so close to a saddle
+that the derivative of the passage can be large. In
+\eqref{eq:centralregular} the corresponding expansion occurs
+gradually along the repelling part of the line. As in
+Section~\ref{sec:twomaps}, we work on short sections about the
+selected orbit. Starting just after the expanding passage, we
+follow the rest of the orbit forwards to the entrance. To return
+to the starting section we must then invert the map computed
+backwards through the expanding passage.
+
+\subsection{A crossing near the saddle}
+In \eqref{eq:centralsaddle} the limiting saddle of
+\eqref{eq:turn} is \((A/b,0)\). Let \(U_s\) be the value of
+\(W_-/\mu^2\) on the perturbed stable branch at \(s=s_b\)
+and let \(v\) be the excess of \(z\) at \(t=M_0\) over the
+perturbed unstable branch. A crossing from left to upper right
+has \(v>0\) and \(W_-/\mu^2>U_s\). Indeed the incoming branch
+limits to the horizontal axis to the left of the saddle and the
+unstable branch leaves with positive components in both coordinates.
+The crossing sector is above the incoming and outgoing graphs.
+In particular \(v\) decreases outwards on the lower graph.
+By convergence to the two separatrices \(v\to0\).
+
+Lemma~\ref{lem:saddle} gives the inverse passage as
+\[
+ W_-/\mu^2-U_s=D_s(v)=A_s v^\nu(1+O(v^\sigma)),\quad
+                 \nu\to A/b^2 .
+\]
+The remaining return to that section is
+\[
+ G_s(v)=F_-(s_-(v))/\mu^2-U_s .
+\]
+By \eqref{eq:modified},
+\[
+ G_s'(v)=-\frac{F_-(s_-)}{\mu^2\widetilde D_-(s_-)}
+                                  \frac{d\log s_-}{dv}.
+\]
+The last factor is negative, with the polynomial bounds proved
+after \eqref{eq:scaledcentral}. By \eqref{eq:predominance},
+\begin{equation}\label{eq:saddlesmall}
+ G_s'>0,\qquad \log G_s'=-I+o(I),\qquad
+                 |G_s''/G_s'|\le\exp(o(I)).
+\end{equation}
+For the last estimate put \(Z(v)=\log s_-(v)\). Then
+\[
+ \frac{G_s''}{G_s'}=\frac{Z''}{Z'}
+     -\frac{1+\dot{\widetilde D}_-}{\widetilde D_-}\,Z'.
+\]
+The quantities \(|Z'|,1/|Z'|,|Z''|\) are bounded by powers
+of \(1/\mu\), while \(\dot{\widetilde D}_-\) is bounded and
+\(|\log\widetilde D_-|=o(I)\).
+
+Thus \(G_s\) takes \(v\) forwards to the incoming section and
+\(D_s\) takes it there backwards. Both derivatives are positive.
+The first return in the inward coordinate \(v\) is
+\(\Pi=D_s^{-1}\circ G_s\). At the cycle \(D_s=G_s\), so its
+multiplier is \(G_s'/D_s'\) and nonattraction gives \(D_s'\le G_s'\).
+Consequently
+\[
+ (\nu-1)|\log v|\ge (1-o(1))I,\qquad
+ \nu>1,\quad v\le\exp(-c I)
+\]
+for some \(c>0\). In particular \(D_s\asymp vD_s'\) is negligible
+compared with \(F_-(s_-)/\mu^2=\exp(-I+o(I))\), so
+\begin{equation}\label{eq:stableheight}
+                       0<U_s=\exp(-I+o(I)).
+\end{equation}
+On the stable branch, let physical time start at the incoming
+section. The height \(y\) is bounded and \(x\) tends to a positive
+number for each field. Integrating \(dy/dt=xy+h\) gives
+\[
+ y(0)=-h\int_0^\infty\exp\left(-\int_0^t x(u)\dd u\right)\dd t .
+\]
+On the left the reference height \(y_0\) has sign \(\sgn h\)
+and magnitude comparable to \(|h|/\mu\). Hence
+\(h<0,\ |h|/\mu^3\lesssim U_s\), giving \eqref{eq:flat1}
+by \eqref{eq:flatcentral}.
+
+At neutrality we have \(D_s'=G_s'\). By
+Lemma~\ref{lem:saddle} and \eqref{eq:saddlesmall},
+\[
+        v\,\frac{D_s''-G_s''}{D_s'}
+            =\nu-1+O(v^\sigma)+O(v\exp(o(I)))>0 .
+\]
+Indeed \(\nu-1\ge I/(2|\log v|)\) dominates both errors even
+if \(\nu\to1\). Differentiating \(D_s\circ\Pi=G_s\) at this
+neutral fixed point gives
+\[
+              \Pi''(v)=(G_s''-D_s'')/D_s'<0 .
+\]
+The displacement thus has positive second derivative in an
+outward coordinate.
+
+\subsection{Comparison of the times on the two sides}
+In \eqref{eq:centralregular} we have
+\[
+             j=\mu^2,\qquad d=o(\mu),\qquad h=o(\mu^3).
+\]
+The limiting central trajectory is \(z=0,\ t'=1\). Both
+\(s=s_b\) sections are transverse to it. Thus the central passage
+has the form
+\[
+              W_+/\mu^2=\Psi(W_-/\mu^2),\qquad
+              \Psi'\asymp1,\qquad |\Psi''|\lesssim1
+\]
+on a fixed neighborhood of zero in scaled coordinates. Indeed along the limiting solution the height variation
+solves \(d(\Delta z)/dt=t\,\Delta z\) in the scaled abscissa
+\(t\). Varying the abscissae of the two endpoints adds no term
+since the limiting graph has zero slope. Also
+\begin{equation}\label{eq:signPsi}
+      \sgn\Psi(0)=\sgn h,\qquad |\Psi(0)|\gtrsim |h|/\mu^3.
+\end{equation}
+Indeed an orbit starting on the left reference graph keeps the
+sign of \(h\) by \eqref{eq:projected}, and the right reference height
+has the opposite sign and magnitude comparable to \(|h|/\mu\).
+For \(h=0\) both graphs lie on the invariant line.
+
+Use \(\log s_+\) on the right exit, with
+\(s_-=\mathcal T(s_+)\) and \(L=d\log s_-/d\log s_+\) as in
+Lemma~\ref{lem:top}. This coordinate increases outwards.
+Indeed \(s_+\) increases with \(x\) on \(w=\omega\), and in
+physical time
+\[
+ \det\left((1,\omega\rho'(x)),(dx/dt,dy/dt)\right)
+                     =\rho(x)\,x\,w_T>0 .
+\]
+Thus the section crosses out of the counterclockwise orbit.
+
+From the right exit we can reach the right central section
+backwards along the line or forwards over the upper arc,
+down the left side and across the central segment.
+Write \(A_+,A_-\) for the respective values of \(W_+\),
+as functions of \(\log s_+\). Both decrease by \eqref{eq:modified},
+\(L>0\) and \(\Psi'>0\). The first return is
+\(\Pi=A_+^{-1}\circ A_-\). The cycle equation \(A_+=A_-\)
+and the logarithm \(H_*=\log(\dot A_+/\dot A_-)\) of the
+derivative ratio are
+\begin{align}
+ F_+(s_+)&=\mu^2\Psi(F_-(s_-)/\mu^2),                     \label{eq:regmatch}\\
+ H_*&= I_-(s_-)-I_+(s_+)+\log\frac{b_+(s_+)}{b_-(s_-)}
+       +\log\frac{\widetilde D_-(s_-)}{\widetilde D_+(s_+)}
+       -\log L-\log\Psi'.                            \label{eq:regH}
+\end{align}
+Here \(\Psi'\) is evaluated at \(F_-(s_-)/\mu^2\).
+The multiplier is \(\exp(-H_*)\). Nonattraction gives \(H_*\le0\),
+or
+\begin{equation}\label{eq:regneed}
+ \frac{F_+(s_+)}{F_-(s_-)}
+       \le \Psi' L\frac{\widetilde D_+(s_+)}{\widetilde D_-(s_-)} .
+\end{equation}
+By \eqref{eq:predominance} the right side is at most \(\exp(o(I))\).
+It follows from \eqref{eq:regmatch} and \eqref{eq:signPsi} that
+\[
+              |h|/\mu^3\lesssim|\Psi(0)|\le\exp(-I+o(I)).
+\]
+It remains to exclude \(h=0\) and prove the sign at neutrality.
+Both follow from one comparison of the two integrals.
+
+\topic{What the endpoint velocities would have to satisfy}
+Assume either \(h\ge0\) at a nonattracting cycle, or
+\(H_*=0,\ \dot H_*\ge0\) at a neutral one. Here the dot refers
+to \(\log s_+\) and, on functions of \(s_-\) alone, to \(\log s_-\).
+Abbreviate the endpoint values \(D_+(s_+),D_-(s_-)\)
+by \(D_+,D_-\), and set
+\[
+               v=d/s_+,\qquad w=j/s_+^2>0,\qquad r=s_-/s_+\to\infty.
+\]
+The limit for \(r\) follows from Lemma~\ref{lem:top}.
+Uniformly for \(s_+z\ge s_b\), \eqref{eq:drift} gives
+\begin{equation}\label{eq:scaledD}
+       D_\pm(s_+z)=p\pm v/z+(1+o(1))w/z^2
+\end{equation}
+with the same bound on the error under logarithmic differentiation.
+Indeed \(|h|(1+s)/(js)=o(1)\) there.
+
+We claim that either assumption implies
+\begin{align}
+ D_-&\le(1+o(1))L D_+,                                  \label{eq:need1}\\
+ (2+o(1))p/s_+-v-w&\le o(|p|/s_++|v|+w)
+                         \quad\text{if }s_+\to\infty.       \label{eq:need2}
+\end{align}
+When \(h\ge0\), \eqref{eq:regmatch} gives
+\(F_+/F_-\ge \Psi'-O(F_-/\mu^2)\). By \eqref{eq:regneed},
+\[
+     \widetilde D_-\le L\widetilde D_+
+                             (1+O(F_-/\mu^2)).
+\]
+In the other case differentiate \eqref{eq:regH} using
+\eqref{eq:modified} to get
+\begin{equation}\label{eq:regdot}
+ 0\le \dot H_*=
+ -\frac{1+\dot{\widetilde D}_+}{\widetilde D_+}
+ + L\frac{1+\dot{\widetilde D}_-}{\widetilde D_-}
+ -\frac{\dot L}{L}
+ +O\left(\frac{L F_-}{\mu^2\widetilde D_-}\right).
+\end{equation}
+Since \(\dot L/L=O(1)\), \(D_\pm,\dot D_\pm\to0\) and
+\(\widetilde D_\pm\sim D_\pm\), both inequalities give
+\eqref{eq:need1}. Indeed \(\dot{\widetilde D}_\pm=o(1)\) by
+\eqref{eq:modified} and the bounds on \(b_\pm/\rho\)
+in Lemma~\ref{lem:clock}.
+
+For \(s_+\to\infty\) the constant term in \eqref{eq:toplarge}
+matters. Using both differentiated remainder bounds we have
+\[
+ L=\frac{s_++O(1/s_+)}{s_++C_*+O(1/s_+)}
+   =1-\frac{2+o(1)}{s_+},\qquad \dot L/L=O(1/s_+).
+\]
+Set \(P_1=|p|/s_++|v|+w\).
+At either endpoint put \(g=\dot b_\pm/b_\pm\) and suppress the
+sign in \(D_\pm\). By \eqref{eq:blarge},
+\(g=1+O(1/s_+),\ \dot g=O(1/s_+)\), so \eqref{eq:scaledD} gives
+\[
+ \widetilde D=\frac{D}{1-Dg}=O(s_+P_1),\qquad
+ \dot{\widetilde D}=\frac{\dot D+D^2\dot g}{(1-Dg)^2}=O(P_1).
+\]
+Here \(D=o(1)\) and \(D/s_+=O(P_1)\). Hence
+\(\widetilde D_+\widetilde D_-/s_+=o(P_1)\).
+Since \(b_-(s_-)\lesssim s_-^2\), by \eqref{eq:Fside} and
+\eqref{eq:predominance} we have, for every fixed \(m>0\),
+\[
+ \frac{F_-(s_-)}{\mu^2}
+ \lesssim \left(\frac{s_-}{\mu}\right)^2\exp(-I)
+ =o\big((\mu/s_-)^m\big).
+\]
+Taking \(m=2\) and using
+\((\mu/s_-)^2\le(\mu/s_+)^2=w\le P_1\) and
+\(\widetilde D_+\to0\), we obtain
+\(\widetilde D_+F_-/\mu^2=o(P_1)\).
+Multiplying \eqref{eq:regdot} by \(\widetilde D_+\widetilde D_-\)
+therefore gives, just as in the case \(h\ge0\),
+\[
+                    \widetilde D_- - L\widetilde D_+\le o(P_1).
+\]
+Now \(\widetilde D_\pm=D_\pm/(1-D_\pm)+O(D_\pm^2/s_+)\).
+For \(a(D)=D^2/(1-D)\) this gives
+\[
+ \begin{aligned}
+ \widetilde D_- - L\widetilde D_+-(D_--L D_+)
+  &=a(D_-)-a(D_+)+(1-L)a(D_+)+o(P_1)\\
+  &=o(P_1).
+ \end{aligned}
+\]
+Indeed \(a'(D)=o(1)\) between the two arguments,
+\(D_--D_+=O(|v|+w)\) and \(1-L=O(1/s_+)\). Substitution of
+\eqref{eq:scaledD} gives \eqref{eq:need2}.
+\topic{The integral comparison}
+We show that \eqref{eq:need1} and \eqref{eq:need2} imply
+\(H_*>0\). The main point is that the extra distance from \(s_+\)
+to \(s_-\) travelled on the left costs more time than can be saved
+on the common interval. First,
+\begin{equation}\label{eq:vsign}
+                  v\ge-(1+o(1))w,\qquad p\ge-o(w).
+\end{equation}
+Indeed, if \(v\le-(1+\alpha)w\) for a fixed \(\alpha>0\),
+positivity of \(D_+\) gives \(p\gtrsim|v|\). Then
+\(D_->D_+\), impossible for bounded \(s_+\) by \eqref{eq:need1}
+since \(\limsup L<1\) there. For \(s_+\to\infty\) it contradicts
+\eqref{eq:need2} directly. Positivity of \(D_-\) and \(r\to\infty\)
+give the other inequality in \eqref{eq:vsign}. After passing to a subsequence we have one of two cases.
+
+\topic{Case 1. \(p\ge c w\) for some fixed \(c>0\)}
+Here \(|v|\lesssim\sqrt{pw}\). For \(v>0\) evaluate the positive
+left drift at \(\sqrt{j/p}\), which lies between \(s_b\) and
+\(s_-\) since \(p\to0\) and \(\sqrt{j/p}/s_+\le1/\sqrt c\).
+For \(v\le0\) use \eqref{eq:vsign}. It follows that \(D_-\sim p\),
+and \(D_+\asymp p\) by \eqref{eq:need1}. For \(s_b/s_+\le z\le1\),
+\[
+ \begin{aligned}
+ D_+(s_+z)&\ge p+(1-o(1))w/z^2-(1+o(1))w/z
+                      \gtrsim p+w/z^2,\\
+ D_-(s_+z)-D_+(s_+z)&\le C w/z^2 .
+ \end{aligned}
+\]
+When the difference of velocities is positive, the larger
+velocity is at least as large as the lower bound for \(D_+\).
+Thus
+\[
+ \left(\frac{1}{D_+(s_+z)}-\frac{1}{D_-(s_+z)}\right)_+
+              \le \frac{C_1 w/z^2}{(p+w/z^2)^2}.
+\]
+Integration in \(\log z\) gives \(O(1/p)\). But \(D_-(s_+z)\lesssim p\) for
+\(1\le z\le r\), so
+\[
+                 I_-(s_-)-I_+(s_+)\ge(c_2\log r-C_2)/p .
+\]
+The remaining terms of \eqref{eq:regH} are bounded below by
+\(-C_3(1+\log r)\), since \(\rho(s_-)/\rho(s_+)\le r^2\),
+\(L=O(1)\) and the endpoint velocities are comparable. Thus
+\(H_*>0\).
+
+\topic{Case 2. \(p=o(w)\)}
+Now \(|v|\le(1+o(1))w\) by \eqref{eq:vsign} and \(D_-(s_+)>0\).
+Hence \(D_+=O(w)\) and \(D_-=o(w)\).
+On \(s_b/s_+\le z\le1/2\) we have \(D_+(s_+z)\gtrsim w/z^2\),
+and on \(1/2\le z\le1\) its derivative in \(z\) is at most
+\(-c_3 w\), by \eqref{eq:scaledD}. Thus
+\[
+ w I_+(s_+)\lesssim 1+\max(0,\log(w/D_+))
+              \lesssim 1+\log(w/D_-),
+\]
+where the last bound follows from \eqref{eq:need1}.
+On the left \(D_-(s_+z)\lesssim w\) for \(1\le z\le r\), so
+\(w I_-(s_-)\gtrsim\log r\). We also have
+\[
+          \frac{w I_-(s_-)}{1+\log(w/D_-)}\longrightarrow\infty .
+\]
+Indeed, on \(s_-/\exp(1)\le s\le s_-\) both \(D_-(s)/w\)
+and \(\dot D_-(s)/w\) tend uniformly to zero. The proof of
+\eqref{eq:predominance} on this last unit interval in \(\log s\)
+applies to \(D_-(s)/w\). Thus \(I_-(s_-)\) dominates \(I_+(s_+)\) and all negative terms
+of \eqref{eq:regH}, whose sum in absolute value apart from \(I_+\)
+is \(O(1+\log r+\log(w/D_-))\). Again \(H_*>0\).
+
+We conclude that \(h<0\), proving \eqref{eq:flat1}, and that
+\(\dot H_*<0\) at neutrality. At a neutral fixed point
+\(\dot A_+=\dot A_-\). Differentiating \(A_+\circ\Pi=A_-\)
+twice in the outward coordinate \(\log s_+\) gives
+\[
+       \Pi''=\frac{\ddot A_--\ddot A_+}{\dot A_+}
+             =-\dot H_*>0 .
+\]
+
+These arguments give the conclusions along the full sequences
+of Proposition~\ref{prop:key}. If one of the signs or limits
+failed, we could take a sequence witnessing failure and apply
+the same analysis to a subsequence. For \eqref{eq:flat0} a failure
+of the upper bound would give a subsequence with
+\(\exp(\pi/\eps)|G(c_I)|\to\infty\), also excluded.
+
+\topic{Comparison for a single real direction}
+For \(q=1\) we can now locate the overlap with
+\cite[Propositions~6.9 and 7.19]{Ger}. Along our nonattracting
+sequences we have proved \(h<0\) eventually in both cases.
+Reversing \(x\) and time in \eqref{eq:projected} gives a field
+\(\widehat{\X}\) of the form \cite[(2.2)]{Ger} with index \(p\),
+mixed coefficient \(-B<0\), \(d_{\rm G}=-d\) and \(g=-h>0\).
+For \(\chi=1+2p\) we have
+\[
+ \Div(y^{-1-2p}\widehat{\X})=y^{-2-2p}(-B y^2+d_{\rm G}y-\chi g).
+\]
+The integral over a periodic disk in \(y>0\) vanishes, so the
+quadratic takes both signs there. Since \(\chi>0\) for \(p\)
+close to zero, it has two distinct positive roots and \(d_{\rm G}>0\).
+
+For \(0<p<1\), let \(r_1\) be the smaller root. The rescaling
+\((x,y,t)\mapsto(x/(Br_1),y/r_1,Br_1t)\) in \cite[(6.4)]{Ger}
+gives, by \eqref{eq:gapproj},
+\[
+ L_{\rm G}=\frac{(1-p)C}{B^2}+\frac{p(1+p)}{\chi^2}
+                       <-\frac1{4\chi^2}<0 .
+\]
+Proposition~6.9 of \cite{Ger} states a bound of two distinct
+cycles around a focus of nonzero trace. At neutrality it gives
+negative outward displacement curvature in the time of
+\(\widehat{\X}\), hence positive curvature in our time.
+For \(-1/2<p<0\), \eqref{eq:gapproj} and the signs above meet
+the hypotheses of \cite[Proposition~7.19]{Ger}, which likewise
+states a bound of two distinct cycles. Neither proposition
+applies directly at \(p=0\). The general bound stated in
+\cite[Proposition~9.10]{Ger} for one simple real direction and
+two nonreal directions is three distinct cycles around one
+equilibrium. Our comparison used the sign of \(h\) already
+proved. In Section~\ref{sec:rotation} we needed both nonvanishing
+and the rate of decay in \eqref{eq:flat1}.

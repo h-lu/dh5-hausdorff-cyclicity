@@ -1,0 +1,428 @@
+\section{Attaining the two bounds}\label{sec:examples}
+
+We return to the coordinates \eqref{eq:system} and construct
+periodic orbits at \(q=0\). The mechanism is visible with three
+separated real roots of \(G\). At the smallest and largest roots
+\(G'>0\) and \(P>0\). Multiplying \eqref{eq:slope} by \(u\)
+gives eigenvalues \(G'\) and \(-P\) at \(u=0\), so both
+directions correspond to saddles at infinity. The transition following the equator near them relates two small
+distances by a power law. The finite transition multiplies one of
+the distances by an exponentially small factor. A translation
+of the resulting graph can give either one or two intersections.
+
+\subsection{A family with three real directions}
+Fix \(0<a<b<1\) and \(0<\tau<1\). Let \(c\) be close to 1
+and \(c>b\). For \(\eps>0\) set
+\begin{equation}\label{eq:product}
+       \delta=\tau e,\qquad
+       G(s)=\delta(s-a)(s-b)(s-c).
+\end{equation}
+This specifies all coefficients of \eqref{eq:system}.
+In \(x=X/\eps,\ y=1+Y\), the fields extend analytically to
+\(\eps=0\) with limit \(\X_0\). Indeed the two quadratic terms
+added to \(xy\) and \(y(y-1)\), in centered coordinates
+\(x,z=y-1\), are
+\(-(\delta/\eps)z^2\) and
+\(a_0\eps^2 x^2+a_1\eps xz+a_2 z^2\), besides the linear
+rotation \(\eps J\).
+
+We use the sections of Section~\ref{sec:phases0}, \(u=u_*\) on
+the right and \(v/s^2=\omega\) on the left, with phases \(r,l\).
+On compact positive slope intervals around \(1\) and \(a\),
+use \(-\log u\) on the right and, in reverse time, \(-\log v\)
+on the left. The speed on the equator is \(G/P\) in these clocks.
+It is \(O(e)\) with its first derivatives in \(s,a,b,c,\tau\)
+and its \(\eps\)-derivative is \(O(\eps)\). By
+Lemma~\ref{lem:phase} the section phases are jointly \(C^3\)
+in the slope and all five parameters up to \(\eps=0\).
+We now prove existence of both transitions without assuming
+a periodic orbit. All estimates are uniform on small fixed
+neighborhoods of \(a,b,\tau\) and \(c=1\).
+
+\begin{lemma}\label{lem:construct}
+The finite transition \(r=\mapB(l)\) is defined near \(l=a\)
+and satisfies
+\begin{equation}\label{eq:exampleB}
+ \mapB(l)\to1,\qquad
+ -\mapB'(l)=\exp\big(-(K_\tau+o(1))/\eps\big),\qquad
+ K_\tau=\frac{\pi}{\sqrt{1-\tau}} .
+\end{equation}
+The first derivatives of \(\mapB(a)\) with respect to
+\(a,b,c,\tau,\eps\) are bounded by powers of \(1/\eps\).
+
+For \(r=c+\rho,\ 0<\rho\le\rho_0\) with \(\rho_0>0\) small
+and fixed, the upper passage ends at a phase \(l=l(\rho)<a\)
+in this neighborhood. We have
+\begin{equation}\label{eq:examplepower}
+        a-l(\rho)\asymp\rho^\nu,\qquad
+        \nu=\frac{P(c)(b-a)}{P(a)(c-b)}.
+\end{equation}
+All the arcs move in the direction of increasing polar angle
+about the marked focus.
+\end{lemma}
+
+\begin{proof}
+\topic{The finite passage}
+Take \(N\) large depending on the compact parameter ranges.
+First consider the two ends of this passage at \(\eps=0\).
+In terms of their phases the limiting arcs are
+\[
+ \begin{aligned}
+ V(s;l)&=s-1+(1-l)\exp(l-s),& V(l;l)&=0,\\
+ U(s;r)&=1-s+(r-1)\exp(r-s),& U(r;r)&=0.
+ \end{aligned}
+\]
+Indeed \(\dot s=1\) and the phases are the intercepts at \(u=0\).
+For \(l\) near \(a\) the left arc increases from zero, crosses
+\(v=\omega s^2\) transversely near \(l\), then stays bounded away
+from zero up to \(N\). On the right the arc with \(r=1\)
+goes from \(U(-N)=N+1\) to \(u=u_*\) transversely.
+Both segments persist, with limiting derivatives
+\[
+ \partial_l V(N;l)=-l\exp(l-N),\qquad
+ \left.\frac{dr}{dU(-N)}\right|_{r=1}=\exp(-1-N).
+\]
+
+Between these two arcs use \eqref{eq:bottom}. On \(|t|\le1/N\)
+we have \(G_b=\tau e(1-at)(1-bt)(1-ct)\).
+An invariant strip \(1-3/N\le w\le1+3/N\) contains the inputs
+from the regular left transition and satisfies
+\(D_b\gtrsim t^2+e\). This follows from \(\tau<1\), taking
+\(N\) large and then \(\eps\) small. At the entrance
+\(v=f_b/D_b=1+O(N\exp(-N))+o(1)\). By \eqref{eq:trap},
+\(0\le v\le2\) throughout.
+The difference \(w-(1-t)\) has physical time derivative
+\[
+              -(1+t)(w-1+t)+O(e)
+\]
+uniformly on the strip. Hence \(w\to1\) for \(t=\eps z\)
+at bounded \(z\), and \(w\to1+1/N\) at \(t=-1/N\), since the
+elapsed time tends to infinity in both cases by
+\(D_b\le t^2+e\). The map \(T\)
+therefore has the same limit as in Lemma~\ref{lem:bottom}.
+We also have
+\[
+ -\eps\log T'
+  =\int_{-1/(N\eps)}^{1/(N\eps)}
+       \frac{1+\eps z+v(D_b)_w}{D_b/e}\dd z
+  \longrightarrow \int_\R\frac{\dd z}{z^2+1-\tau}=K_\tau .
+\]
+Indeed \((D_b)_w=O(e)\) and the integrand is bounded by
+\(C/(1+z^2)\). Composing with the two end segments as in
+Lemma~\ref{lem:B} proves \eqref{eq:exampleB}.
+For the parameter bounds, the scalar equation in \(\sigma\)
+has \((F_b)_w<0\) on the passage and parameter derivatives
+bounded by \(C/\eps^4\) since \(D_b\gtrsim e\).
+Variation of constants on the fixed \(\sigma\)-interval gives
+a polynomial bound. Dependence on the other two transitions is
+regular.
+
+\topic{The upper passage}
+On each positive-slope phase chart, \eqref{eq:phaseg} has first
+integral \(\Phi(S)+\delta\log|u|\), where, with \(J=\{a,b,c\}\),
+\begin{equation}\label{eq:residues}
+ \Phi(S)=\sum_{i\in J}\lambda_i\log|S-i|,\qquad
+ \lambda_i=\frac{P(i)}{\prod_{j\in J\setminus\{i\}}(i-j)} .
+\end{equation}
+In fact \(\Phi'=\delta P/G\). In particular
+\(\lambda_c,\lambda_a\) are both positive and bounded away from
+zero. On the right the phase increases from \(c+\rho\)
+in decreasing \(\log u\) until the orbit reaches a fixed slope
+\(s_R>c\) separated from the roots. To see this, the phase speed
+is positive from \(r\) up to a little beyond \(s_R\), and the
+actual slope differs by \(O(u)\). Also \(G(s)\ge-C\delta u\)
+by this same difference, so \(\dot s>0\) by \eqref{eq:slope}.
+Choose \(u_*\) small first. At that cut
+\begin{equation}\label{eq:rightcut}
+                     \delta\log u_R=\lambda_c\log\rho+O(1).
+\end{equation}
+
+Continue through the vertical to a fixed slope \(s_L\in(0,a)\)
+on the left, separated from \(a\). In polar coordinates of
+\((X,Y)\) the homogeneous angular component on this arc is
+\(\delta\prod_{i=a,b,c}(\sin\theta-i\cos\theta)\gtrsim\delta\),
+and the linear angular speed is positive. While the inverse radius
+\(n\le1\), \(|d\log n/d\theta|\lesssim1/\delta\), by boundedness
+of the radial coefficients. By \eqref{eq:rightcut} we may fix
+\(\rho_0\) small enough that the whole arc has \(n\) exponentially
+small in \(1/\delta\). At \(s_L\) its inverse abscissa \(v_L\)
+satisfies \(\delta\log v_L=\lambda_c\log\rho+O(1)\).
+
+On the left the phase starts near \(s_L\) and increases towards
+\(a\) in increasing \(\log v\), staying below \(a\).
+Since the phase differs from \(s\) by \(O(v)\), the slope
+stays in a compact positive interval until \(v/s^2=\omega\).
+There \(G(s)\le C\delta v\), so \(\dot s>0\), and
+\[
+ \dot v=P-m_1v>0,\qquad
+ \frac{d\log(v/s^2)}{d\log v}
+          =1-\frac{2(Mv-G)}{s(P-m_1v)}=1+O(v+\delta)>0 .
+\]
+Thus the crossing occurs in finite log time and is unique. By
+\eqref{eq:residues} at the two ends of this last passage,
+\[
+                \lambda_a\log(a-l)=\lambda_c\log\rho+O(1).
+\]
+Thus \eqref{eq:examplepower} holds with
+\(\nu=\lambda_c/\lambda_a\). By reducing \(\rho_0\) we ensure
+that all outputs belong to the domain of \(\mapB\). The finite
+arcs also have increasing polar angle by regularity at the two
+ends and \(D_b>0\) between them.
+\end{proof}
+\subsection{Choosing the translation}
+We now start on the right section, with coordinate \(\rho=r-c\)
+increasing inwards. Put \(\Delta=\mapB(a)-c\). The difference
+between the final and initial coordinates in Lemma~\ref{lem:construct}
+is
+\begin{equation}\label{eq:construct}
+ \begin{aligned}
+ D(\rho)&=\mapB(l(\rho))-c-\rho=\Delta-\rho+E(\rho),\\
+ E(\rho)&=\exp\big(-(K_\tau+o(1))/\eps\big)\rho^\nu>0
+                         \quad(0<\rho\le\rho_0).
+ \end{aligned}
+\end{equation}
+Here the \(o(1)\) is uniform, by the mean value theorem.
+In the earlier comparisons one passage was computed backwards.
+Here both have been computed forwards. The resulting returns are
+\[
+\begin{array}{ccl}
+ \text{section coordinate} & \text{increases} & \text{first return}\\ \hline
+ l\ \text{(left exit)} & \text{outwards} & \mapR^{-1}\circ\mapB\\
+ v\ \text{(after the saddle)} & \text{inwards} & D_s^{-1}\circ G_s\\
+ \log s_+\ \text{(right exit)} & \text{outwards} & A_+^{-1}\circ A_-\\
+ \rho\ \text{(right phase)} & \text{inwards} & \rho\mapsto\mapB(l(\rho))-c
+\end{array}
+\]
+The first three comparisons use germs at a known periodic orbit.
+We need the last map on the whole interval \(0<\rho\le\rho_0\)
+before we can locate its fixed points.
+
+Let \(J_*\) be a short open interval about \(1\) with
+\(\overline{J_*}\subset(0,s_R)\). By \eqref{eq:exampleB} and
+\(r=s+O(u_*)\), both the starting and the final point belong to
+\(\Sigma=\{u=u_*,\ s\in J_*\}\) for small \(u_*,|c-1|,\rho_0\)
+and sufficiently small \(\eps\). At any crossing,
+\(\dot u=-m_1(s)u_*-P(s)<0\), so \(\dot X>0\).
+Since \(r\) increases with \(s\), the section coordinate increases
+towards the inside of a counterclockwise orbit.
+
+By Lemma~\ref{lem:construct} the polar angle increases.
+The upper passage crosses the upward vertical ray once, from
+right to left. The finite passage crosses the downward vertical
+ray once, from left to right. Thus for initial and final slopes
+\(s_i,s_f\) the lifted angle in the \((X,Y)\)-plane runs from
+\(\arctan s_i\) to \(2\pi+\arctan s_f\). Intersections with
+\(\Sigma\) are possible only for angles in \(\arctan J_*\) and
+\(2\pi+\arctan J_*\). In each of these
+intervals there is at most one crossing of \(u=u_*\), since
+every crossing has \(\dot u<0\). The final hit is therefore the
+first return.
+At a positive zero of \(D\) the angle has increased by exactly
+\(2\pi\). The orbit encloses the focus, and distinct positive
+zeros give distinct orbits.
+
+The value \(D(0)=\Delta\) is a continuous extension only.
+At \(r=c\) the projected phase stays equal to \(c\) by
+\eqref{eq:phaseg}, and \(s=c+O(u)\) as \(u\downarrow0\).
+The trajectory runs to infinity.
+
+\begin{proof}[Proof of attainment in Theorem~\ref{thm:count}]
+For one cycle fix \(c<1\) with \(0<1-c<\rho_0\). Then
+\(D(0)>0>D(\rho_0)\) for all small \(\eps>0\).
+The coefficients in the original axes form a real analytic germ
+in \(\eps\), so the analytic upper bound gives one attracting
+cycle.
+
+For a pair choose constants \(a,b,\tau\) for which
+\[
+            \nu_0=\frac{b-a}{a(1-b)}<1 .
+\]
+For example \(a=1/2,\ b=3/5\) give \(\nu_0=1/2\).
+Choose \(k'>K_\tau/(1-\nu_0)\), and put
+\(r_\eps=\exp(-k'/\eps)\). For each small \(\eps\) we can
+choose \(c\) near 1 so that
+\begin{equation}\label{eq:centering}
+                         \Delta=-r_\eps .
+\end{equation}
+Indeed \(\mapB(a)\to1\) uniformly for \(c\) on a fixed interval
+about 1, so the intermediate value theorem applies. Every such
+choice has \(c\to1\), whence \(\nu\to\nu_0\). Now
+\[
+       \eps\log\frac{E(r_\eps)}{r_\eps}
+              \longrightarrow k'(1-\nu_0)-K_\tau>0 .
+\]
+Thus \(D(0)<0<D(r_\eps)\) and \(D(\rho_0)<0\).
+There are two distinct marked cycles. They are hyperbolic by
+the upper bound and converge to the whole of \(\Gamma\) by
+Proposition~\ref{prop:localize}. We have chosen \(c\) separately
+for each \(\eps\). By the analytic upper bound, no such choice
+can give a field analytic at \(\eps=0\). The rotation diagram
+also gives a double cycle.
+\end{proof}
+
+The examples attaining Theorem~\ref{thm:count} also occur in
+the seven-parameter family \cite[(2.14)]{DR}. To verify the
+analytic dependence needed here, write that family as
+\(\X_0\) plus the span of
+\[
+   (1,0),\ (x,0),\ (x^2,0),\ (y^2,0),\ (xy,0),\ (0,x^2),\ (0,xy).
+\]
+Pull back by translations, a shear \(y\mapsto y+\alpha x\)
+and a scaling of \(y\), and allow a constant time scaling.
+At the identity the additional derivatives are
+\[
+ (y,0),\ (x,2y-1),\ (x^2,xy-x),\ (xy,y^2),\ (xy,y^2-y).
+\]
+Together these form a basis of the twelve-dimensional coefficient
+space. The analytic inverse function theorem thus gives changes
+tending to the identity, analytic in the field. They preserve
+the mark and the return multiplicities. For the angle estimate
+we keep the original axes, since a shear changes the angles.
+
+\begin{proof}[Proof of the lower estimate in Theorem~\ref{thm:width}]
+Let \(k>\pi\). By first choosing \(\tau>0\) small and then
+\(b>a\) close to \(a\), we can take
+\[
+                       K_\tau/(1-\nu_0)<k'<k
+\]
+in \eqref{eq:centering}. We show that the two cycles persist
+through all rotations \(|\beta|\le\exp(-k/\eps)\) of the resulting
+field in the original \((x,y)\)-plane.
+
+Its linear part at the mark in those coordinates is \(I+\eps J\).
+After rotation and normalization of the real part the new ratio
+is \(\eps_\beta=\tan(\arctan\eps+\beta)>0\). In particular
+\(\eps_\beta-\eps=O(\beta)\). To recover \eqref{eq:system}, rotate
+the axes to the near-horizontal zero of the radial quadratic
+term, scale to set the first mixed coefficient to one, and stretch
+by \(\eps_\beta\). At \(\beta=0\) the first two changes are the
+identity. Their angle derivatives are bounded since the radial
+zero is uniformly simple and the mixed coefficient stays near one.
+The stretch and the division of the new \(G\) by its leading
+coefficient cost at most fixed powers of \(1/\eps\). Indeed the
+leading coefficient starts at \(\tau\eps^2\) and the changes in
+the polynomial coefficients before division are
+\(O(\eps^{-m}|\beta|)\) for a fixed \(m\). Its three roots remain
+simple and separated. Thus the changes in \(a,b,c,\tau\) are
+also bounded by \(C\eps^{-m'}|\beta|\) for a fixed \(m'\).
+By Lemma~\ref{lem:construct} the change in \(\Delta\) is
+\(o(r_\eps)\), uniformly on this angle interval.
+
+Using subscripts \(\beta\) for the rotated parameters in
+\eqref{eq:construct}, we have uniformly
+\[
+ \eps\log\frac{E_\beta(r_\eps)}{r_\eps}
+   = k'(1-\nu_\beta)
+      -\frac{\eps}{\eps_\beta}(K_{\tau_\beta}+o(1))
+    \longrightarrow k'(1-\nu_0)-K_\tau>0 .
+\]
+The three strict signs at \(0,r_\eps,\rho_0\) therefore persist.
+Hence the coexistence interval has length at least \(2\exp(-k/\eps)\).
+Letting \(k\downarrow\pi\) proves \eqref{eq:width}.
+\end{proof}
+
+\subsection{The half-plane bound for the two-cycle examples}\label{sec:overlap}
+We compare the two-cycle construction with the upper bound
+stated in \cite[Proposition~9.9]{Ger}. Take the fields chosen in
+\eqref{eq:centering}. For the lower estimate in
+Theorem~\ref{thm:width} we also include, for fixed \(k>\pi\),
+the rotations \(|\beta|\le\exp(-k/\eps)\) of the examples chosen
+for that \(k\), expressed again in \eqref{eq:system}.
+In both cases \(c\to1\), \(\Delta<0\) and the limits of \(a,b\)
+satisfy \(\nu_0<1\). We check the hypotheses of the proposition
+for all sufficiently small \(\eps\).
+
+\topic{The sign at the largest root}
+Use the affine coordinates \eqref{eq:affine} at the largest root
+\(c\) of \eqref{eq:product}. Here \(D(c)=P(c)+G'(c)\to1\)
+and \(h=\linepol(c)/D(c)\) as in \eqref{eq:linepol}--\eqref{eq:affine}.
+Thus
+\[
+           y=1+\frac{D(c)}{M(c)}(s-c)X,\qquad \dot y=xy+h .
+\]
+At the left phase \(l=a\) we have \(s<c\) for small fixed
+\(\omega\), hence \(y>0\) since \(X<0\). If \(h\ge0\), the
+ordinate remains positive on the finite passage to the right
+phase \(\mapB(a)\).
+
+Under the same assumption the point of right phase \(c\)
+has \(y\le0\). Indeed \(s-c=O(u)\) along its outgoing trajectory,
+so \(y\) stays bounded while \(x\sim D(c)/u\) and
+\(\dot u\to-P(c)<0\). Thus the integrating factor
+\(\exp(-\int_0^t x(v)\dd v)\) tends to zero. Multiplying \(y\)
+by this factor gives a nondecreasing function with limit zero.
+Since \(y\) increases with right phase on \(u=u_*\), we would
+have \(\mapB(a)>c\), contrary to \(\Delta<0\). Thus \(h<0\).
+All marked cycles lie in \(y>0\), since the mark is \((-h,1)\)
+and a closed orbit cannot cross \(y=0\) in just one direction.
+
+\topic{Reversal and the root inequalities}
+We now use \(a,b\) for the limiting roots, and \(k=1-p\)
+as in \eqref{eq:projcoef}. Put \(A_0=(1-a)(1-b)\) and \(T=a+b-2ab\).
+Then
+\[
+       k\sim\delta A_0,\quad B\sim-\delta T,\quad
+       C\sim-\delta ab,\qquad (d,j,f,h)\to(2,1,-1,0).
+\]
+Indeed \(G'(c)/\delta\to A_0\), \(G''(c)/(2\delta)\to2-a-b\),
+and the limiting affine coordinates are \(x=Y,\ y=1+Y-X\).
+
+Set \(\sigma=\sqrt{-C}\) and take
+\(x_{\rm G}=\sigma y,\ y_{\rm G}=-x,\ t_{\rm G}=-t\).
+In these variables \eqref{eq:projected} takes the form of
+\cite[(8.1)]{Ger}. With primes denoting derivatives in
+\(t_{\rm G}\), we obtain
+\[
+ \begin{aligned}
+ x_{\rm G}'&=g+x_{\rm G} y_{\rm G},\\
+ y_{\rm G}'&=j+(f/\sigma)x_{\rm G}-x_{\rm G}^2
+               +(-d+\lambda x_{\rm G})y_{\rm G}+p y_{\rm G}^2 ,
+ \end{aligned}
+\]
+where \(g=-\sigma h>0,\ \lambda=-B/\sigma>0\) and
+\(0<q_{\rm G}=p<1\). Write \(\chi=1+2p\) and
+\(R=b(1-a)/(a(1-b))=1+\nu_0\in(1,2)\). The coefficient
+in \cite[Lemma~8.1]{Ger} satisfies
+\[
+ U=1-\frac{p(1+p)}{\chi^2}\frac{\lambda^2}{k}
+   \longrightarrow 1-\frac{2(1+R)^2}{9R}
+   =\frac{(2-R)(2R-1)}{9R}>0 .
+\]
+
+It remains to check the ordering of the roots in
+\cite[(9.1)]{Ger}. On the line of zero divergence let
+\(\bar P,\bar R\) denote the two velocities. At \(x_{\rm G}=\sigma z\)
+we have \(y_{\rm G}=r_z=(d+Bz)/\chi\). The two polynomials
+\(N=\chi\bar P\) and \(Q^*=(1+p)\lambda\bar P/(k\chi)-\bar R\)
+of \cite[Lemma~8.1]{Ger} are given by
+\[
+ \begin{aligned}
+ N(\sigma z)/\sigma&=-\chi h+dz+Bz^2,\\
+ Q^*(\sigma z)&=\frac{(1+p)(-B)}{k\chi}(-h+zr_z)
+                   -j-fz-Cz^2+(1+p)r_z^2 .
+ \end{aligned}
+\]
+The marked focus is now at \((\sigma,h)\) and attracts.
+The original trace at \((-h,1)\) gives
+\(N(\sigma)/\sigma=d+B-\chi h=2\). Since \(N(0)>0\) and \(B<0\),
+\(N\) has roots \(-d_0<0\) and \(a_{\rm G}>\sigma\). The leading coefficient
+of \(Q^*\) in \(x_{\rm G}\) is \(U>0\), and
+\[
+       Q^*(0)\to-1/9,\qquad
+       Q^*(\sigma)\to 8/9+4T/(9A_0)>0 .
+\]
+Thus the positive root of \(Q^*\) lies in \((0,\sigma)\)
+and the other is negative. In the normalization of
+\cite[(8.3), (9.1)]{Ger} this gives
+\[
+ \frac{Q^*(d_0 z)}{U d_0^2}=(z-\rho_{\rm G})(z+S_{\rm G}),
+ \quad 0<\rho_{\rm G}<A_{\rm G}=a_{\rm G}/d_0,\quad S_{\rm G}>0 .
+\]
+Hence the bound stated in \cite[Proposition~9.9]{Ger} covers
+these examples in \(x_{\rm G}>0\). Time reversal inverts the
+return and preserves the order of its displacement. Steps~1
+and~4 of that proof describe a quadratic minimum of the reversed
+displacement at neutrality and split the double zero by varying
+the corrected root \(\rho_{\rm G}\). In Theorem~\ref{thm:width}
+the parameter is the angle of rotation of the velocities in the
+original plane.

@@ -1,0 +1,345 @@
+\section{From the local estimates to the cycle count}\label{sec:rotation}
+
+We first give the consequences of Proposition~\ref{prop:key}.
+The argument uses two different features of its bounds. Nonvanishing
+matters on analytic curves. The size of the errors matters under
+rotation, since the polynomial determining possible invariant lines
+is then fixed.
+
+\subsection{Analytic perturbations}
+Suppose there were a sequence of nonattracting marked orbits on one
+side of an analytic germ through \(\X_0\), with parameters tending
+to zero. The continued equilibrium is analytic, and its discriminant
+is negative on this sequence, hence on that whole punctured side
+near zero. After substituting \(t=\pm u^2\), \(u>0\), the ratio
+\(\eps\) is a positive integral power of \(u\) times an analytic
+unit. We check that the tests in \eqref{eq:flat0} and
+\eqref{eq:flat1} are analytic in \(u\) at zero.
+
+Normalize \(A\) to have trace two by dividing the field by
+the real part of its eigenvalues. Then \((A-I)^2=-\eps^2I\).
+For a fixed nonzero \(v\), the basis \(v,(A-I)v/\eps\) is
+meromorphic in \(u\), is invertible for small \(u>0\), and
+represents \(A\) by \(I+\eps J\). Aligning and scaling the divergence
+also uses meromorphic functions, since the norm of a nonzero
+meromorphic vector on this side is a power of \(u\) times an
+analytic unit. The resulting coefficients are bounded on the
+sequence by Section~\ref{sec:normalize}. Thus their poles are
+removable. The zero of \(F\) used for the last rotation is simple
+in the limit. After that analytic choice and the stretch by \(\eps\),
+the remaining poles are removable by Lemma~\ref{lem:roots}.
+
+In particular \(q\) exists. The implicit function theorem at the
+simple limiting root in either test gives analyticity, as claimed.
+Both bounds imply decay faster than every power of \(u\)
+along the sequence. In \eqref{eq:flat1} we need only that
+\(\mu\) is bounded. An analytic germ with such decay vanishes
+identically, contrary to the strict inequalities in
+Proposition~\ref{prop:key}. Thus eventually all marked orbits
+on either side attract hyperbolically. Two such orbits would have
+a nonattracting orbit between them, by the displacement signs and
+the angular motion in Lemma~\ref{lem:chord}.
+
+\subsection{The invariant cubic}
+We next bound the length of any angle interval on which there
+is always a nonattracting cycle. At each angle we may choose
+the cycle independently. We can still compare the different
+angles because the same cubic polynomial restricts the possible
+invariant lines throughout the rotation.
+
+\begin{lemma}\label{lem:window}
+Let \(\X\to\X_0\) and let \(I\) be intervals of positive length
+with \(\sup_{\beta\in I}|\beta|\to0\). Suppose that every
+\(R_\beta\X\), \(\beta\in I\), has a nonattracting marked cycle.
+Writing \(\eps_*=\sup_{\beta\in I}\eps(R_\beta\X)\), we have
+\begin{equation}\label{eq:length}
+                 \limsup\eps_*\log|I|\le-\pi .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In the original centered coordinates define
+\[
+ S=A^{-1}Q,\qquad \mathcal C(v)=\det(v,S(v)),\qquad
+ \xi=\|\mathcal C\|.
+\]
+Rotation of the values leaves \(S,\mathcal C\) unchanged. The
+case \(\xi=0\) would give \(S(v)=n(v)v\) with \(n\) linear,
+by polynomial division. Off the stationary line \(1+n=0\)
+the flow would follow the orbits of the linear source, so
+\(\xi>0\).
+
+\topic{An angle for each possible line}
+For \(1+n(v)=0\) to be invariant under \(R_\beta\X\), the polynomial
+\(nR_\beta(A v+Q(v))\) must be divisible by \(1+n(v)\).
+Its linear term determines the quotient. Writing \(\alpha\)
+for the unit covector in the direction of \(nR_\beta A\), the
+quadratic terms give
+\begin{equation}\label{eq:invariant}
+                    \alpha S(v)=\alpha(v)n(v).
+\end{equation}
+Thus the direction \(\ker\alpha\) is a root of \(\mathcal C\).
+Conversely, at a root the quotient in \eqref{eq:invariant}
+determines \(n\), and \(\beta\) must rotate \(A\ker\alpha\)
+to \(\ker n\).
+
+To compare nearby fields we need this quotient also at directions
+slightly off a root. In orthonormal coordinates \(u=\alpha(v)\),
+\(w=\alpha^\perp(v)\), write
+\[
+     \alpha S(v)=c_2 u^2+c_1 u w+c_0 w^2,\qquad
+     N(S,\alpha)(v)=c_2u+c_1w .
+\]
+The linear form \(N\) is unchanged by reversing the sign of
+either unit covector. It depends smoothly on the direction,
+agrees with \(n\) at a root, and tends uniformly to the vertical
+coordinate \(z\) since \(S(v)\to z v\). Hence for invariant lines
+of fields close to the base at small angles, \(\ker\alpha\)
+has slope \(s=o(1)\). On these slopes the angle
+\[
+             b(S,s)=\arg\ker N(S,\alpha)-\arg A(1,s)
+\]
+with representative near zero has uniformly bounded derivatives
+in \(S,s\). In this formula \(A\) stays fixed. For a field with
+\(S\) perturbed to \(S^*\) and \(A\) unchanged, an exact invariant
+line at angle \(\beta\) therefore gives
+\begin{equation}\label{eq:nearangle}
+ |\beta-b(S,s)|+|\mathcal C(1,s)|\lesssim\|S^*-S\|.
+\end{equation}
+
+\topic{Transport of small errors}
+Apply the normalization of Section~\ref{sec:normalize} separately
+at each angle, using \(\eps=\eps(R_\beta\X)\). The changes of
+coordinates and their inverses cost at most a fixed power of
+\(1/\eps\). Indeed, if \(T\) takes the conformal basis back to
+the original one, then
+\[
+ \|T\|\|T^{-1}\|=\|TJT^{-1}\|
+       =\|(R_\beta A/\lambda-I)/\eps\|=O(1/\eps)
+\]
+by singular value decomposition, with \(\lambda\) the real part
+of the rotated eigenvalues. The divergence covector before and
+after this change has norm bounded above and away from zero,
+and transforms by composition with \(T\) and the bounded time
+factor \(1/\lambda\). Thus both norms are \(O(1/\eps)\).
+The extra stretch costs at most one more power. The induced maps
+on directions also have polynomially bounded derivatives, by
+normalizing the image of a unit vector. In the estimates below
+\(O(\eps^{-m})\) allows a different fixed exponent \(m\) at each
+occurrence.
+
+If \(L\) takes the scaled coordinates to the original ones,
+the corresponding maps are
+\[
+          S_L(v)=L^{-1}S(Lv),\qquad
+          \mathcal C_L(v)=\mathcal C(Lv)/\det L .
+\]
+The time normalization cancels in \(S_L\). Directly from
+\eqref{eq:system}, \(\mathcal C_L(1,s)=-H(s)/(1+e)\). Thus
+\(\|H\|=O(\eps^{-m}\xi)\). Classify the
+angles by \(a_1\le1/2\) and \(a_1>1/2\) in \eqref{eq:system}.
+Proposition~\ref{prop:key} implies that along any sequence in the
+first class \(a_1\to0\), and along any in the second \(a_1\to1\).
+All estimates obtained by this sequential argument are uniform
+within the indicated class.
+
+\topic{Angles with \(a_1\le1/2\)}
+Replacing \(a_0\) by \(a_0-G(c_I)\) gives an exact invariant
+line, changing \(S\) by \(O(\eps^{-m}\exp(-\pi/\eps))\).
+Here and below we undo the linear changes and the rotation to
+define \(S^*\). In the scaled axes the kernel of the linear part
+of the normal velocity in \eqref{eq:yprime} has slope
+\((c_I-1)/(1+ec_I)\to0\). It is a zero of the modified \(H\). This also follows from the
+identity, valid for \(1+ec\ne0\),
+\[
+ H\left(\frac{c-1}{1+ec}\right)
+ =-\frac{1+e}{(1+ec)^3}
+       \left((1+ec)^2G(c)+M(c)\linepol(c)\right).
+\]
+The original \(H\) tends in \(C^1\) to \(s\) on compact sets and
+has all real roots bounded. Thus it has a unique real root, within
+\(O(|G(c_I)|)\) of that slope. Consequently \(\mathcal C\) has
+just one real projective root, fixed over the entire rotation.
+By \eqref{eq:nearangle} and the direction estimate, all angles
+in this class lie within \(O(\eps^{-m}\exp(-\pi/\eps))\) of the
+angle given by that root.
+
+\topic{Angles with \(a_1>1/2\)}
+Here the norm \(\xi\) itself could be very small. The coefficients
+of \(H\), in increasing order, are
+\[
+ -a_0,\quad 1-a_1+ea_0,\quad -\delta-a_2+ea_1,\quad e-\delta+ea_2 .
+\]
+In the variable order \(a_0,a_1,a_2,\delta\), this affine
+coefficient map has determinant \(1+e\). Its zero is
+\((a_0,a_1,a_2,\delta)=(0,1,0,e)\).
+At that zero \(c=0\), and
+\(\dot x=(2X+(1-e)Y)y\), so \(d=j=h=0\)
+in \eqref{eq:projected}.
+Smooth dependence at the simple root gives
+\(\mu^3\lesssim\eps^{-m}\xi\). Keeping \(c\) fixed, change \(G(s)\) to
+\[
+             G(s)+\frac{D(c)h}{1+ec}(s-c).
+\]
+This sets \(\linepol(c)=0\) without moving the root. By
+\eqref{eq:flat1}, for any fixed \(K>0\) we obtain
+\(\|S^*-S\|=o(\xi\exp(-K/\eps))\).
+
+Set \(d_*=\exp(-2\pi/\eps_*)\) and use \(K=8\pi\).
+If four angles in this class had pairwise distances at least
+\(d_*\), their slopes in \eqref{eq:nearangle} would be separated
+by at least a fixed multiple of \(d_*\). Interpolation at these
+four slopes would give
+\[
+         0<\xi\lesssim d_*^{-3}\max_i|\mathcal C(1,s_i)|=o(\xi).
+\]
+Indeed, each Lagrange denominator contains three differences and
+the numerators have bounded coefficients. A maximal separated
+set therefore covers this class by at most three intervals of
+radius \(d_*\). The first class lies in one interval of length
+\(O(\eps_*^{-m}\exp(-\pi/\eps_*))\), by monotonicity of this
+bound for small \(\eps_*\). Summing the lengths proves
+\eqref{eq:length}.
+\end{proof}
+
+\subsection{The sign at a fold and continuation of cycles}
+We orient the coordinates by reflection if needed so the orbits
+are counterclockwise. On a marked disk a ray is a section, by
+Lemma~\ref{lem:chord}. The first return is defined on the full
+radial interval up to the orbit. Indeed the angular speed extends
+in polar coordinates to a positive function at radius zero, and
+the disk is invariant. The return is analytic, also at zero, and
+the displacement is positive at small positive radii since the
+equilibrium repels. Thus the zeros up to any chosen cycle are
+isolated and finite.
+
+In ordinary radius \(R\) the angular equation under rotation has
+parameter derivative
+\begin{equation}\label{eq:rotation}
+ \partial_\beta\left(\frac{dR}{d\theta}\right)
+    =-R\left(1+\left(\frac{\dot R}{R\dot\theta}\right)^2\right)<0 .
+\end{equation}
+This follows by rotating the radial and tangential components.
+Integration of the inhomogeneous variational equation shows that
+the return has strictly negative parameter derivative on each
+cycle. Hence an attractor shrinks on every ray and a repeller
+expands. By Proposition~\ref{prop:key} a neutral cycle has a
+quadratic minimum of its displacement in outward radius, for
+all sufficiently close fields. In view of \eqref{eq:rotation}
+it is a transverse fold, with two simple cycles on the
+larger-angle side.
+
+We will use the following compactness observation. A monotone
+family of marked cycles staying in a compact annulus free of
+equilibria has a periodic limit at a limiting angle. Indeed
+the disks contain a common ball around \(m\), since the symmetric
+part of the linearization near \(\X_0\) is uniformly positive
+definite and the radius increases in a small fixed ball.
+The gauges are therefore equi-Lipschitz. Their monotone limit
+is uniform, and bounded radii give a simple closed limiting
+curve. It is invariant by continuous dependence of the flows.
+A flow box at each point shows that each orbit is open in this
+curve, so connectedness gives a single periodic orbit.
+
+\begin{proof}[Proof of the upper bound in Theorem~\ref{thm:count}]
+An inner hyperbolic repeller and an outer hyperbolic attractor
+are impossible arbitrarily close to \(\X_0\). Otherwise let
+\(\eta=\|\X-\X_0\|\to0\) along such fields and increase \(\beta\)
+from zero to \(\sqrt\eta\). The two branches would stay within the
+initial closed annulus, free of equilibria for every angle because
+rotation keeps all zeros fixed. At an endpoint the compactness
+observation applies for each fixed initial field. Simple limiting
+orbits continue, and no branch can approach a fold from the
+smaller-angle side. Thus there would be a nonattracting orbit
+throughout \([0,\sqrt\eta]\). Since \(R_\beta A=I+O(\sqrt\eta)\)
+there, \(\eps_*=O(\sqrt\eta)\), contradicting
+Lemma~\ref{lem:window}.
+
+If the total multiplicity were at least three, a sufficiently
+small increase of angle would split every double cycle in a
+selected finite collection and preserve the simple ones. We can
+take a collection containing all orbits up to a chosen outer one.
+On that compact radial interval, enlarged slightly past the
+outer orbit, there are no further zeros after the perturbation
+away from the chosen zeros, by continuity and uniform repulsion
+near the source. Three successive simple orbits starting at the
+innermost would attract, repel, attract, which we just excluded.
+The displacement signs now give exactly the alternatives stated.
+The analytic upper bound was proved at the start of the section.
+\end{proof}
+
+A consequence of the change of basis is that the same restriction
+can be read directly from the spectrum at one equilibrium.
+
+\begin{corollary}\label{cor:spectral}
+There is an absolute \(\eps_0>0\) such that, for any real quadratic
+field and any focus with eigenvalues \(\lambda(1\pm\iu\eps)\),
+\(\lambda\ne0,\ 0<\eps<\eps_0\), the cycles enclosing that focus
+have total multiplicity at most two.
+\end{corollary}
+
+\begin{proof}
+Reverse time for a sink. A violating sequence with \(\eps\to0\)
+would, before the stretch in Section~\ref{sec:normalize}, give
+fields converging after translation to \(\X_0\). All cycles about
+the focus undergo the same change of coordinates. Conjugacy and
+inversion of the return preserve multiplicities.
+\end{proof}
+
+\begin{proof}[Proof of the diagram and upper estimate in Theorem~\ref{thm:width}]
+Choose \(b_0>0\) and then the coefficient neighborhood so that
+Theorem~\ref{thm:count}'s upper bound and the fold sign hold
+throughout the rotation. At \(-b_0\) the linear angular velocity
+is strictly negative in every direction. Thus there is no marked
+cycle of the chosen orientation there.
+
+An attracting branch continues upwards in angle all the way to
+\(b_0\). Its disks shrink inside the starting disk, which contains
+no other equilibrium. The compactness observation and the fold
+sign again apply. A pair followed downwards in angle stays in its
+initial annulus and has to meet in a fold, since two distinct
+limits would continue and a common simple limit is impossible.
+If the initial cycle is double, start with \(\beta_f=0\).
+There is no earlier cycle of this orientation, since an earlier
+attracting branch would persist through the fold. Every nonempty
+configuration gives such a branch at that angle or just above.
+A later fold would coexist with the persistent attractor.
+Another interval with two cycles would also require such a fold,
+by downward continuation of a pair in that interval.
+
+Let \(\beta_b\) be the upper endpoint of the interval with two
+cycles, provisionally allowing \(b_0\). The condition
+\(\det(v,R_\beta A v)>0\) for unit \(v\) at a marked cycle gives
+\(\beta_f\ge -C\eta\), since \(A=I+O(\eta)\).
+Truncate the interval at \(\sqrt\eta\) if needed.
+Lemma~\ref{lem:window}, with \(\eps_*=O(\sqrt\eta)\) on the
+truncated interval, gives length \(o(\sqrt\eta)\). Thus for all
+sufficiently close fields no truncation was necessary. Moreover
+\[
+ \eps_\beta^2=\frac{4\det A}{(\tr R_\beta A)^2}-1
+\]
+has bounded angle derivative. By \eqref{eq:length}, \(W\) is smaller than every power of
+\(\eps_*\). Since angle zero is in the closure of the interval,
+\[
+       0\le\eps_*^2-\eps(\X)^2\le C W=o(\eps_*^2).
+\]
+Thus \(\eps(\X)/\eps_*\to1\), proving the upper estimate in
+\eqref{eq:width}. Throughout this argument \(W\) measures rotation
+of the initial field in the original orthonormal axes. The changes
+of basis in Lemma~\ref{lem:window} serve only to estimate the
+line tests at each angle.
+
+At \(\beta_b\) the attracting cycle persists. The expanding
+disks have decreasing gauges with a uniform limit \(r\), now
+possibly zero in some directions. It is not identically zero by
+Proposition~\ref{prop:localize}, with \(b_0\) and the coefficient
+neighborhood small. Normalizing \((v+r m,r)\) gives an injective
+circle parametrization, including the directions with \(r=0\).
+The limit is invariant by continuity of the compactified flows.
+It lies strictly outside the surviving attractor, since they are
+separated by the two cycles at any fixed interior angle. If regular
+everywhere it would be periodic by the flow-box argument. Since it has a finite point it would then be entirely
+finite, by invariance of the equator. It would be a second marked
+cycle at the endpoint, contradicting the diagram. Hence the
+limiting curve contains a singularity.
+\end{proof}

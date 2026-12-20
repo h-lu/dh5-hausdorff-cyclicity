@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1.01cm,y=1.01cm]
+  \begin{scope}
+    \draw[axes] (-2.45,0)--(2.45,0) node[right] {\(x\)};
+    \draw[axes] (0,-.35)--(0,2.54) node[left] {\(y\)};
+    \foreach \a/\b in {-2.2/.24,-2.2/1.22,-2.2/2.12,-.86/2.27,
+                         .86/2.27,2.2/2.12,2.2/1.22,2.2/.24,
+                         -1.05/.02,-.37/.02,.37/.02,1.05/.02} {
+      \draw[flow=.67] (0,1)--(\a,\b);
+    }
+    \draw[ember,line width=1.7pt] (-2.35,0)--(2.35,0);
+    \fill[ink] (0,1) circle(1.65pt);
+    \draw[ink,thin] (.08,1.08)--(.92,1.92) node[above right,inner sep=1pt] {\(m_0\)};
+    \node[below,ember] at (1.5,-.02) {\(y=0\)};
+  \end{scope}
+  \draw[ink,->] (2.74,1.08)--(3.61,1.08) node[midway,above] {\(j\)};
+  \begin{scope}[shift={(5.95,1.08)}]
+    \draw[black!55] (0,0) circle(1.75);
+    \draw[fill=ember!5,draw=ember,line width=1.7pt]
+           (-1.75,0)--(1.75,0) arc(0:180:1.75)--cycle;
+    \fill[ink] (0,{1.75/sqrt(2)}) circle(1.65pt)
+        node[right=1pt] {\(j(m_0)\)};
+    \draw[ember] (-1.51554,.875)--(-.96,.56) node[right] {\(\Gamma\)};
+    \node[below] at (0,-.1) {\(\overline{j(\{y=0\})}\)};
+    \node at (0,-1.01) {\(y<0\)};
+    \node[ember] at (0,2.04) {upper equator};
+  \end{scope}
+\end{tikzpicture}

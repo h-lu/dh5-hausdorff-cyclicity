@@ -1,0 +1,289 @@
+\section{The view from the enclosed equilibrium}\label{sec:geometry}
+
+We first recover the limiting curve from convexity. We then change
+basis at the equilibrium. This second operation can stretch one
+direction without bound, so it matters that we identify \(\Gamma\)
+in the original coordinates first.
+
+\subsection{The periodic disk}
+Convexity and the uniqueness of the enclosed equilibrium are
+classical properties of quadratic periodic orbits
+\cite[Lemmas 3 and 4 in the Russian translation]{Tung}. We recall
+the chord argument, including the angular motion needed for
+returns on a ray. See also \cite[Lemma~2.1]{Ger} for this
+argument and the return on the full radial interval.
+
+\begin{lemma}\label{lem:chord}
+Every periodic orbit of a real quadratic field bounds a strictly
+convex disk containing a unique equilibrium. Its linearization has
+nonreal eigenvalues. The angular velocity about that equilibrium
+has one strict sign throughout the punctured closed disk.
+\end{lemma}
+
+\begin{proof}
+On a line transverse to the orbit at every intersection the
+normal velocities alternate in sign along the line, since the
+orbit is a simple closed curve. Four intersections would
+require three zeros of a polynomial of degree at most two. If
+the disk were nonconvex, a segment between interior points could
+pass outside it. A nearby transverse line would then have at least
+four intersections, by taking a regular value of the normal
+projection. A boundary segment is impossible since its supporting
+line would be invariant.
+
+A line through the interior now cuts a chord with transverse ends,
+since every tangent supports the disk. The normal component has opposite
+signs there, hence exactly one simple zero on the open chord. The
+index of the field on the orbit is one, so there is an equilibrium
+inside. Two would contradict the assertion on their common chord.
+On every line through the equilibrium this simple zero is at the
+equilibrium itself. Thus there is no real eigendirection, and the
+velocity at any other point of the chord is transverse to the line.
+\end{proof}
+
+Write the translated field at \(m\) as \(A p+Q(p)\), where \(Q\)
+is homogeneous quadratic. On a ray \(v=(\cos\theta,\sin\theta)\)
+let \(r(\theta)>0\) denote the \emph{reciprocal} distance to a
+marked orbit. Extend \(r\) by positive homogeneity to the plane.
+Thus \(r(p)\) is the least \(t\ge0\) for which \(p\) belongs
+to \(t\) times the translated disk. This is the gauge of the
+disk based at \(m\). In \cite[proof of Lemma~5.10, p.~107]{Ger}
+the hemisphere parametrization uses a gauge based at the limiting
+equilibrium and assumes a common interior ball. Here we obtain
+the bound on the gauge from the orbit equation. By convexity
+\(r\) is subadditive, so on the unit circle
+\[
+       |r(v)-r(w)|\le\max\{r(v-w),r(w-v)\}\le(\max r)|v-w| .
+\]
+In particular \(|r'|\le\max r\), with prime denoting the angular
+derivative. Put
+\[
+ a=v\cdot Av,\qquad h_0=\det(v,Av),\qquad
+ F=v\cdot Q(v),\qquad b=\det(v,Q(v)).
+\]
+In physical time, \(\dot r=-ar-F\) and \(\dot\theta=h_0+b/r\).
+After multiplication of the field by \(r\) both equations
+extend smoothly to \(r=0\), with the angular velocity there
+equal to \(b\). This gives the compactified flow near infinity.
+On the orbit, eliminating time gives
+\begin{equation}\label{eq:polar}
+                    (h_0r+b)r'=-r(ar+F).
+\end{equation}
+
+\begin{proposition}\label{prop:localize}
+As \(\X\to\X_0\), every choice of marked orbits converges to
+\(\Gamma\) in Hausdorff distance. Conversely, all periodic orbits
+at sufficiently small Hausdorff distance from \(\Gamma\) for
+sufficiently small perturbations are marked.
+\end{proposition}
+
+\begin{proof}
+Here \(a\to1,\ h_0,b\to0,\ F\to\sin\theta\) uniformly. At a
+maximum \(M_0\) of \(r\), \eqref{eq:polar} gives \(M_0=-F/a\),
+so \(M_0\) stays bounded. If \(M_0\to0\) on a subsequence, the
+functions \(r/M_0\) have a uniform limit along a further subsequence,
+by the derivative bound. Dividing \eqref{eq:polar} by \(M_0\)
+shows that this continuous limit vanishes wherever \(\sin\theta\ne0\),
+contrary to its maximum one. Every uniform limit of \(r\) is thus
+nonzero, is nonnegative and satisfies \(r(r+\sin\theta)=0\).
+By continuity the only choice is
+\[
+                        r_0=(-\sin\theta)_+ .
+\]
+The compactified orbit is parametrized by normalizing
+\((v+r m,r)\) to unit length. At \(r_0\) the upper rays end on the
+equator and the lower rays on the line \(y=0\). This proves the
+first assertion, uniformly over the choices of orbit.
+
+For the converse, three points of a sufficiently close orbit are
+near the images of \((-2,0),(2,0)\) and the upward direction at
+infinity. In the plane the third point has \(y\) arbitrarily large
+and \(|x|/y\) arbitrarily small. Their triangle contains a fixed
+ball around \(m_0\), and Lemma~\ref{lem:chord} applies.
+\end{proof}
+
+\subsection{A normalization for an arbitrary focus}\label{sec:normalize}
+A focus with a small angular speed can have very eccentric linear
+orbits. We use coordinates in which the angular speed of the
+linear part is constant. After a change of basis and positive time
+scaling, the linear part is \(I+\eps J\), where
+\(J(x,z)=(-z,x)\) and \(\eps\) is as in Theorem~\ref{thm:width}.
+For now assume just that the focus repels and is enclosed by a
+periodic orbit.
+
+Since the integral of the divergence over the disk is zero, the
+linear form \(\Div Q\) is nonzero. By rotation of the axes and a
+common spatial scaling we set \(\Div Q=3z\). In polar coordinates
+this reads \(3F+b'=3\sin\theta\). By Lemma~\ref{lem:chord},
+\(\eps r+b>0\). Using the antipodal direction as well, we have
+\[
+    \|b\|_\infty\le\eps\max r,\qquad
+    \max r\le 1+\tfrac13\|b'\|_\infty .
+\]
+The trigonometric polynomial \(b\) has degree at most three, so
+\(\|b'\|_\infty\lesssim\|b\|_\infty\). It follows that
+\(\max r=O(1)\), \(b=O(\eps)\) and \(F=\sin\theta+O(\eps)\).
+Since \(Q(v)=Fv+bJv\) on the circle, \(Q(x,z)=z(x,z)+O(\eps)\)
+in coefficients. Translated by \(m_0\), these normalized fields
+tend to \(\X_0\). In particular Proposition~\ref{prop:localize}
+applies a second time, in this basis.
+
+At each horizontal direction the limiting values of both \(r\)
+and \(F\) vanish. To look more closely at this region, we
+rotate the horizontal axis to the nearby simple zero of \(F\).
+This removes \(x^2\) from the first component of \(Q\).
+Rescaling space then gives \(xz\) coefficient one in that component.
+Both changes are \(O(\eps)\) from the identity. To resolve slopes
+of order \(\eps\), we put \(X=\eps x,\ Y=z\).
+The equations become
+\begin{equation}\label{eq:system}
+ \begin{aligned}
+ \dot X&=X+XY-eY-\delta Y^2,\\
+ \dot Y&=X+Y+a_0X^2+a_1XY+(1+a_2)Y^2 .
+ \end{aligned}
+\end{equation}
+At this point \(a_0=O(1/\eps),\ a_1=O(1),\ a_2=O(\eps)\)
+and \(\delta=O(e)\). These estimates apply even when the initial change of basis
+has arbitrarily large condition number.
+
+\subsection{The same slope on opposite rays}
+The directions that will need separate estimates occur near the
+two horizontal ends of \(\Gamma\). The coordinates
+\[
+             s=Y/X,\qquad u=1/X
+\]
+distinguish the two ends by the sign of \(u\). We use the polynomials
+\begin{equation}\label{eq:polys}
+ \begin{aligned}
+ M(s)&=1+es^2,\qquad m_1(s)=1-es,\qquad P(s)=s-\delta s^2,\\
+ G(s)&=a_0+a_1s+a_2s^2+\delta s^3,\qquad H(s)=M(s)P(s)-m_1(s)G(s).
+ \end{aligned}
+\end{equation}
+The quartic terms in \(H\) cancel. We shall use \(G\) for angular
+motion at infinity and \(H\) to detect directions where the
+linear and quadratic parts are parallel. In these coordinates
+\begin{equation}\label{eq:slope}
+ \dot s=M+G/u,\qquad \dot u=-m_1u-P,\qquad
+ \frac{du}{ds}=-\frac{u(m_1u+P)}{Mu+G}.
+\end{equation}
+Write the two intersections with a marked orbit as
+\(u=U(s)>0\) and \(u=-V(s)<0\). Then \(MU+G>0\) and \(MV-G>0\).
+Both \(U,V\) are convex since they are the gauge in the
+\((x,z)\)-plane evaluated at \((1/\eps,s)\) and \((-1/\eps,-s)\).
+Their slopes are bounded by the secant slopes at infinity,
+determined by the gauge at the vertical unit vectors. By
+Proposition~\ref{prop:localize}, uniformly on the real axis,
+\begin{equation}\label{eq:bounds}
+       -1-o(1)\le U'\le o(1),\qquad -o(1)\le V'\le1+o(1).
+\end{equation}
+
+\begin{lemma}\label{lem:roots}
+Along any sequence of normalized fields with a marked orbit and
+\(\eps\to0\), the coefficient \(a_0\) is bounded and \(\delta>0\)
+eventually. All real projective roots of \(G,H\), homogenized
+to degree three, have bounded finite slopes. Their limit points
+lie in \([0,1]\) for \(G\) and \([-1,0]\) for \(H\). Every
+subsequential limit \(q\) of \(a_1\) belongs to \([0,1]\).
+\end{lemma}
+
+\begin{proof}
+Use the last \((x,z)\) coordinates before stretching, and put
+\(g_0=b/\eps\). Then
+\begin{equation}\label{eq:polar2}
+ \eps(r+g_0)r'=-r(r+F),\qquad -r(\theta)<g_0(\theta)<r(\theta+\pi).
+\end{equation}
+At the upward vertical, \(F\to1\), so \(g_0\le0\) would contradict
+the bound on \(r'\). There \(g_0=\delta/e\). If \(g_0=0\),
+then \(r+F=-\eps r'\), and the antipodal equation gives
+\(|F|=O(\eps)\). If \(F=g_0\), then \(r=-\eps r'\) at both
+directions, so \(|F|=O(\eps)\) again. As \(F\to\sin\theta\) in
+\(C^1\) with its zeros fixed on the horizontal, these directions
+all lie within \(O(\eps)\) of the horizontal. They correspond to
+the claimed roots by the identities, for \(s=\tan\theta/\eps\),
+\[
+ g_0=\eps\cos^3\theta\,G(s),\qquad
+ F-g_0=\eps\cos^3\theta\,H(s).
+\]
+A real homogeneous cubic has a real projective zero. A bounded root
+of \(G\) gives \(a_0=O(1)\). Passing to a subsequence with
+\(a_1\to q,\ a_2/\eps\to b_*,\ \delta/e\to d_*\), the limit of
+\(g_0\) on the unit circle is \(z(qx^2+b_*xz+d_*z^2)\).
+By \eqref{eq:polar2} the factor in parentheses lies in \([0,1]\)
+for \(z\ne0\), hence also for \(z=0\).
+
+At a root of \(G\), \(U'=-(m_1U+P)/M\) and \(V'=(P-m_1V)/M\).
+Using \eqref{eq:bounds} gives \(0\le\lim s\le1\).
+At a root of \(H\), the slopes are \(-m_1 U/M,-m_1 V/M\), so
+\(U\le1+o(1)\), \(V=o(1)\) there. Now
+\(-U<G/M=P/m_1<V\) gives the other interval.
+\end{proof}
+
+\subsection{Two tests for an invariant line}\label{sec:tests}
+The polynomial \(G\) describes the flow on the equator.
+A root \(c\) gives a singular direction there. To test
+whether a finite line of slope \(c\) is invariant, put
+\begin{equation}\label{eq:linepol}
+ E(s)=1+a_2+\delta s,\quad D(s)=P(s)+G'(s),\quad
+ \linepol(s)=E(s)M(s)-(1+es)D(s).
+\end{equation}
+In the next formulas quantities without arguments are evaluated at
+\(c\). For \(D\ne0\), set
+\begin{equation}\label{eq:affine}
+ Z=Y-cX,\quad h=\linepol(c)/D,\quad
+ y=1+DZ/M,\qquad x=DX+EZ-h.
+\end{equation}
+The letters \(x,y\) now refer to the affine coordinates
+\eqref{eq:affine}. In fact for any \(c\) with \(D\ne0\),
+\begin{equation}\label{eq:yprime}
+ \dot Z=MX+(1+ec)Z+G(c)X^2+DXZ+EZ^2,\quad
+ \dot y=xy+h+(D/M)G(c)X^2.
+\end{equation}
+Thus \(y=0\) is invariant exactly when \(G(c)=\linepol(c)=0\). In fact the
+Jacobian of \eqref{eq:affine} is \(D^2/M>0\), and \(X\) ranges
+over the whole real line on \(y=0\).
+
+Pass to a subsequence on which \(a_1\to q\). If \(q=0\), then \(G\to0\)
+in coefficients by Lemma~\ref{lem:roots}, and \(\linepol\to1-s\).
+We first solve \(\linepol(c_I)=0\) near 1 and test \(G(c_I)\).
+If \(q=1\), then \(H\) tends to a constant which must be zero
+since it has a bounded root. Hence \(G\to s\). We first solve
+\(G(c)=0\) near 0 and test \(h\). In this case \(D\to1\).
+
+For any real root \(c\) of \(G\) with \(D(c)\ne0\), the change
+\eqref{eq:affine} gives
+\begin{equation}\label{eq:projected}
+ \dot x=p x^2+dx+j+y(f+Bx+Cy),\qquad \dot y=xy+h.
+\end{equation}
+This is the form in \cite[(2.2), Lemma~2.5]{Ger}, with that
+paper's \(q,g\) equal to our \(p,h\). Our \(q\) is the limit
+of \(a_1\). For \(q=1\) and the root near zero we put
+\(\mu=\max\{|d|,\sqrt{|j|},|h|^{1/3}\}\).
+
+The following local assertion is the main estimate. In the first
+case the test \(G(c_I)\) measures the error in choosing the right
+direction at infinity. In the second, \(h\) is the normal velocity
+on the candidate line itself. The error bounds have to hold even
+when a perturbation is almost tangent to the set of fields with
+that invariant line.
+
+\begin{proposition}\label{prop:key}
+Consider a sequence of fields \eqref{eq:system} in the normalization
+above with \(\eps\to0,\ a_1\to q\), and a nonattracting marked
+orbit for each field. Then \(q=0\) or \(q=1\). In the respective
+cases, eventually,
+\begin{align}
+ q=0\colon\quad &0<|G(c_I)|\lesssim\exp(-\pi/\eps),
+                     \label{eq:flat0}\\
+ q=1\colon\quad &0<|h|,\qquad
+       \eps\log(|h|/\mu^3)\longrightarrow-\infty .
+                     \label{eq:flat1}
+\end{align}
+At every neutral orbit in the sequence, apart from at most finitely
+many terms, the outward displacement has a strictly positive
+second derivative.
+\end{proposition}
+
+The sign assertion refers to a transverse coordinate increasing
+outwards. It is independent of the choice of such a coordinate,
+since at a neutral fixed point the second derivative changes by
+a positive factor under conjugacy.

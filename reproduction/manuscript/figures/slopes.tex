@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1.5cm,y=1.08cm]
+ \foreach \pos/\markname in {0/U,3.7/V}{
+   \begin{scope}[shift={(\pos,0)}]
+     \draw[axes] (-1.16,0)--(1.99,0) node[right] {\(s\)};
+     \draw[axes] (0,-.23)--(0,2.28) node[above] {\(\markname_0\)};
+     \foreach \val/\ticklabel in {-1/-1,1/1} {
+       \draw (\val,.055)--(\val,-.055) node[below] {\(\ticklabel\)};
+     }
+     \node[below left] at (0,0) {\(0\)};
+   \end{scope}
+ }
+ \draw (-.05,1)--(.05,1) node[below left=1pt] {\(1\)};
+ \draw[flow=.32] (-1.1,2.1)--(1,0);
+ \draw[ember,line width=1.25pt] (1,0)--(1.89,0);
+ \draw[ember,->] (1.18,.19)--(1.76,.19);
+ \begin{scope}[shift={(3.7,0)}]
+    \draw (-.05,1)--(.05,1) node[left=1pt] {\(1\)};
+    \draw[ember,line width=1.25pt] (-1.12,0)--(.5,0);
+    \draw[ember,->] (-.88,.19)--(-.28,.19);
+    \draw (.5,.045)--(.5,-.045) node[below] {\(l_0\)};
+    \draw[flow=.62] plot[domain=.5:1.89,samples=50] (\x,{\x-1+.5*exp(.5-\x)});
+    \node[align=center,anchor=east] at (1.85,1.85) {left ray\\ \(X<0\)};
+ \end{scope}
+ \node[align=center] at (1.18,1.85) {right ray\\ \(X>0\)};
+\end{tikzpicture}

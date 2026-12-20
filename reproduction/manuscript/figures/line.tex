@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1.54cm,y=1.42cm]
+ \draw[axes] (-.66,0)--(6.16,0) node[right] {\(x\)};
+ \draw[axes] (0,-.04)--(0,2.08) node[above] {\(y\)};
+ \draw[guide] (-.4,1)--(5.9,1);
+ \node[left] at (-.38,1) {\(1\)};
+ \fill[ink] (0,1) circle (1.8pt);
+ \node[above right] at (0,1) {\((0,1)\)};
+ \draw[ember,line width=1.1pt] (-.63,0)--(2.6,0);
+ \foreach \ellval/\xmax/\lab in {0/1.225/0,1.2/.66/1.2,2.6/.429/2.6} {
+    \fill[ember] (\ellval,0) circle (1.6pt);
+    \node[below] at (\ellval,-.03) {\(\lab\)};
+    \draw[flow=.42] plot[samples=50,domain=0:\xmax,variable=\t]
+       ({(\ellval+(1+\ellval)*\t)*exp(\t)},{1+(-1+(1+\ellval)*\t)*exp(\t)});
+    \fill[ocean] ({(1+\ellval)*exp(1/(1+\ellval))},1) circle(1.65pt);
+ }
+ \draw[ink,thin] (2.71,1.06)--(2.43,1.5)
+    node[above left,inner sep=1pt]{\(R_0(0)=\exp(1)\)};
+\end{tikzpicture}

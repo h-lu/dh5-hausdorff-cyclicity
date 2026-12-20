@@ -1,0 +1,58 @@
+\section{Projection along the contracting direction}\label{app:projection}
+
+We prove Lemma~\ref{lem:phase} with bounds independent of the
+length of the \(r\)-interval. The point is to follow both the full
+flow and the flow on the invariant graph for the same amount of
+time, so that the remaining difference decays exponentially.
+
+\begin{proof}[Proof of Lemma~\ref{lem:phase}]
+Extend the coefficients outside the box with bounded derivatives,
+using cutoffs on the enlargement. Keep \(k\ge1/2\), and
+\(\|f\|_{C^1}\) small. For a short interval of length \(\eta\)
+where \(f=O(\eta^2)\) and \(f'=O(\eta)\) we can do this on an
+enlargement of comparable length, with higher derivative bounds
+depending on the fixed \(\eta\). Include \(b\) as a variable with
+\(b'=E(b)r'\), and put \(a_0=(r,b)\) in this proof. Let \(\Phi_T\)
+denote the flow on \(w=0\) for this augmented base. The derivative
+of \(\Phi_{-T}(a_0(T))\) in \(T\) is
+\begin{equation}\label{eq:phaseint}
+ D\Phi_{-T}(a_0(T))\,\big(1,E(b(T))\big)\,w(T)f_1(b(T),w(T)).
+\end{equation}
+Here the vector \(\big(1,E(b)\big)\) is a column. We give the
+bounds allowing integration to \(+\infty\) in \(C^4\).
+
+Fix a small \(\gamma>0\), say \(\gamma<1/100\). Take the first
+derivative of the base vector field on \(w=0\) bounded by
+\(\gamma/4\), and \(|w(0)|\) small. The variational equations give
+\(\|D^j\Phi_{\pm T}\|\le C_j\exp(j\gamma T)\) for \(1\le j\le5\).
+Indeed the forcing at order \(j\) is a sum of products of lower
+variations of total order \(j\). For the full flow we claim that for \(1\le j\le4\)
+\begin{equation}\label{eq:phasevar}
+ \|D^j a_0(T)\|\le C_j\exp(j\gamma T),\quad
+ \|D^j w(T)\|\le C_j\exp((-1/4+j\gamma)T).
+\end{equation}
+To check the induction, \(|w(T)|\le|w(0)|\exp(-T/2)\).
+The equation for the highest transverse variation has diagonal
+coefficient \(-k-wk_w\le-1/3\), coupling to the highest base
+variation of size \(O(|w(T)|)\), and lower-order forcing bounded by
+\(C_j\exp((-1/4+j\gamma)T)\). Every term of this forcing contains
+\(w\) or a transverse variation. The base equation has diagonal
+block of norm at most \(\gamma/4+C|w(T)|\), bounded coupling to
+the transverse variation, and forcing \(O(\exp(j\gamma T))\).
+On any finite time interval let \(B_j,W_j\) be the suprema after
+division by the respective exponentials in \eqref{eq:phasevar}.
+Variation of constants in the two equations gives
+\(W_j\le C_j+C|w(0)|B_j\) and \(B_j\le C_j+C W_j\), with constants
+independent of interval length. Absorption proves \eqref{eq:phasevar}.
+
+The derivatives through order four of \eqref{eq:phaseint} are
+therefore \(O(\exp((-1/4+9\gamma)T))\). The limit of
+\(\Phi_{-T}(a_0(T))\) exists in \(C^4\) and intertwines the flows
+by a time shift. Both motions change \(b\) along the same equation
+\(db/dr=E(b)\), so the limiting pair is
+\((\bar r,b(\bar r))\) when started at \((r,b(r))\).
+The difference \(\bar r-r\) vanishes for \(w=0\) and depends only
+on \(b,w\) by translation in the adjoined \(r\). Dividing by \(w\)
+gives the stated \(C^3\) bounds. The derivative along \(r\) at
+fixed \(w\) is \(1+O(w)\), so this is a regular coordinate.
+\end{proof}

@@ -1,0 +1,240 @@
+\section{A comparison of the two exterior integrals}\label{sec:cubic}
+
+The closure equation \eqref{eq:match} contains the whole exterior
+of \([l,r]\). We will pair its two ends. A logarithmic derivative
+removes the singularity at infinity before the pairing, and the
+same correction preserves the derivative comparison at a neutral
+cycle. This permits roots of \(G\) to coalesce at arbitrary rates.
+
+\subsection{A necessary inequality for closure}
+Throughout the section set
+\begin{equation}\label{eq:linearP}
+  L(s)=P(s)+\tfrac13G'(s)=(1+2a_2/3)s+a_1/3,\qquad
+  h_*=\frac{L(l)}{L(r)},\qquad p_*=\frac{P(l)}{P(r)} .
+\end{equation}
+Write \(a=-G(l)>0,\ b=G(r)>0,\ \Delta=r-l\). By
+\eqref{eq:regular0} and \(l/\mu\to\infty\),
+\(h_*\sim p_*\sim l,\ 1-h_*\sim\Delta\).
+Here \(r\to1\), and both ratios are in \((0,1)\).
+Define
+\begin{equation}\label{eq:ABCD}
+ B_0=\frac{b h_*^3}{a},\quad
+ C_0=\frac{h_*^2}{a}(\Delta G'(r)-3b),\quad
+ D_0=\frac{h_*}{a}(\Delta G'(l)-3a).
+\end{equation}
+
+\begin{lemma}\label{lem:pair}
+On the sequence of nonattracting cycles with \(q=0\), eventually
+\begin{equation}\label{eq:pair}
+                         C_0-D_0>3(1-B_0).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By \eqref{eq:badder}, \(B_0\lesssim\exp(-\pi/\eps)l^{5/2}\).
+Replacing \(P\) by \(L\) in the integral gives an absolutely
+convergent integral \(J_0\) with
+\begin{equation}\label{eq:correction}
+ J_0=\left(\int_r^\infty+\int_{-\infty}^l\right)\frac{L}{G}\dd s
+    = I(r,l)+\tfrac13\log(a/b)
+    = O(1+|\log B_0|).
+\end{equation}
+The logarithms at symmetric large endpoints cancel. For the last
+bound use \eqref{eq:match}, \(b_1(l)\asymp l^2\) and
+\(|\log l|=O(1+|\log B_0|)\).
+
+Set \(x=(s-r)/(s-l)\) and \(z=h_* x\). As \(s\) runs over
+the exterior through infinity, \(x\) goes from zero to infinity.
+The polynomial
+\[
+ (1-x)^3G\left(\frac{r-lx}{1-x}\right)
+ = b+(\Delta G'(r)-3b)x+(\Delta G'(l)-3a)x^2+ax^3
+\]
+is positive, with value \(\delta\Delta^3\) at \(x=1\).
+Let \(A_0=\max(1,|C_0|,|D_0|)\) and
+\(Q(z)=(B_0+C_0z+D_0z^2+z^3)/A_0\).
+Since \(L\) is linear, substitution gives
+\begin{equation}\label{eq:transformed}
+ J_0=\frac{\Delta L(r) h_*^2}{a A_0}
+               \int_0^\infty\frac{1-z}{Q(z)}\dd z .
+\end{equation}
+The prefactor tends to infinity. Indeed \(a+b=o(\Delta)\) by
+the mean value theorem. This and \(G'(r)=o(1)\) suffice for
+\(a|C_0|=o(\Delta h_*^2)\). For \(a\) and \(a|D_0|\) use also
+\(G'(l)=o(l)\), \(a=o(l^2)\) if \(l\to0\).
+
+Now pair \(z\) with \(1/z\) and write \(Q^*(z)=z^3 Q(1/z)\).
+The integrand on \((0,1)\) becomes
+\begin{equation}\label{eq:reciprocal}
+ \begin{aligned}
+ &(1-z)\left(\frac1{Q(z)}-\frac1{Q^*(z)}\right)\\
+ &\qquad=\frac{(1-z)^2}{A_0 Q(z)Q^*(z)}
+  \left[(1-B_0)(1-z)^2+(3(1-B_0)-C_0+D_0)z\right].
+ \end{aligned}
+\end{equation}
+If \eqref{eq:pair} fails along a subsequence, this is nonnegative
+on the entire interval. Moreover on \(0<z<c/A_0\), with a small
+absolute \(c>0\),
+\[
+  Q^*(z)\ge1/(2A_0),\qquad Q(z)\le B_0/A_0+3z\le Q^*(z)/2 .
+\]
+Hence the integral on this interval alone is at least
+\(c_1\log(1/B_0)\), for some fixed \(c_1>0\). The diverging prefactor in
+\eqref{eq:transformed} contradicts \eqref{eq:correction}.
+\end{proof}
+
+\subsection{The sign at a neutral cycle}
+At a neutral cycle \(\mapR'=\mapB'\). We will prove that
+\(\partial_l\log(\mapR'/\mapB')<0\). To convert the error
+estimates in \(\Dt_r\) into an estimate on ordinary derivatives,
+we need the nonattraction hypothesis. Since \(P(r)\to1\),
+\eqref{eq:badder} gives
+\[
+    \frac{G(r)}{|g(l)|}
+       =P(r)\frac{G(r)P(l)}{|G(l)|P(r)}
+       \lesssim \exp(-\pi/\eps)\sqrt l .
+\]
+We claim that on these cycles
+\begin{equation}\label{eq:Rcurv}
+ \frac{\mapR''}{\mapR'}=
+        \frac{g'(r)-g'(l)}{g(l)}+\frac{o(1)}{l}.
+\end{equation}
+In fact, put \(N_l=1+g(l)(\log b_1)'(l)\) and
+\(D_r=1+\Dt_r\mathcal E\). Differentiating \eqref{eq:upperder}
+before estimating gives
+\[
+ \frac{\mapR''}{\mapR'}=
+ \frac{g'(r)N_l/D_r-g'(l)}{g(l)}
+    +\frac{N_l'}{N_l}-\frac{N_l\,\Dt_r^2\mathcal E}{g(l)D_r^2}.
+\]
+By \eqref{eq:leftb}, \(N_l-1=O(|g(l)|/l)\) and
+\(N_l'=o(1)/l\). Moreover \(g'(r)=o(1)\). For the remaining
+errors, \eqref{eq:match} gives \(D_r-1,\Dt_r^2\mathcal E=o(G(r))\).
+Division of these two errors by \(g(l)\) therefore gives
+\(o(\exp(-\pi/\eps)\sqrt l)\), by \eqref{eq:badder}.
+This proves \eqref{eq:Rcurv} without a lower bound on \(|G(l)|\).
+
+If the desired derivative were nonnegative along a subsequence,
+\eqref{eq:Bder} and \eqref{eq:Rcurv}, with \(g(l)<0\), would give
+\[
+ g'(r)-g'(l)\le-\frac a{P(l)}\,\frac{1+l+o(1)}l .
+\]
+Expanding \(g=G/P\) and using \(P'(l)/P(l)=1/l+O(\delta)\),
+we obtain
+\[
+ G'(r)-\frac{G'(l)}{p_*}\le O(b)+
+               \frac a{p_*}\left(-1+\frac{o(1)}l\right).
+\]
+The change of numerator in \eqref{eq:linearP} has the exact
+cancellation
+\begin{equation}\label{eq:cancel}
+ G'(r)-\frac{G'(l)}{h_*}
+     =\frac{P(l)}{L(l)}
+              \left(G'(r)-\frac{G'(l)}{p_*}\right).
+\end{equation}
+Consequently, multiplying by \(\Delta h_*^2/a\) and using
+\eqref{eq:ABCD} gives
+\[
+ C_0-D_0
+ \le 3h_*-3B_0/h_*+O(\Delta B_0/h_*)+o(\Delta).
+\]
+Here \(B_0/h_*=o(1)\) and \(1-h_*\sim\Delta\), in contradiction
+to \eqref{eq:pair}. Thus
+\((\mapR-\mapB)''=\mapR'\partial_l\log(\mapR'/\mapB')>0\).
+The displacement of \(\mapR^{-1}\circ\mapB\) has strictly
+positive second derivative, since the inverse map is decreasing.
+\subsection{The distance to the invariant line}\label{sec:invariant0}
+The upper bound in \eqref{eq:badder} gives
+\(0<G(r)\lesssim\exp(-\pi/\eps)\). This concerns an orbit
+coordinate. To prove \eqref{eq:flat0} we must replace \(r\) by a
+quantity determined by the field and exclude exact equality.
+
+\topic{A fixed phase for the finite passage}
+Since \(\mapB(l)=r>l\) and \(\mapB\) decreases, it has a unique
+fixed point \(c\) between \(l\) and \(r\), by its extension in
+Lemma~\ref{lem:B}. In particular \(0<r-c\lesssim\exp(-\pi/\eps)\),
+so \(c\to1\) and \(|G(c)|\lesssim\exp(-\pi/\eps)\).
+We claim
+\begin{equation}\label{eq:ccompare}
+                        |c-c_I|\lesssim |G(c)|.
+\end{equation}
+
+Change \(a_0\) by \(-G(c)\) to make \(c\) a root, leaving
+\(D,E,\linepol\) unchanged. In the affine coordinates
+\eqref{eq:affine} the modified field has \(\dot y=xy+h\).
+At either end the curve of phase \(c\) of this modified field
+approaches infinity with \(s-c=O(|u|)\), by
+\eqref{eq:phaseg}. Thus \(y\) stays bounded there. The two
+curves extend regularly to \(s=N\) on the left and \(s=-N\)
+on the right. Their ordinates there, \(y_L,y_R\), satisfy
+\[
+                             h y_L\ge0,\qquad h y_R\le0 .
+\]
+Indeed \(x\sim D/u,\ \dot u\to-P(c)<0\) at the two ends.
+The integrating factor \(\exp(-\int x\dd t)\), normalized at the
+finite section, tends to zero in backward time on the left and
+forward time on the right. Integration of \(\dot y=xy+h\)
+gives the two signs.
+
+In the original field the two section points of phase \(c\)
+are within \(O(|G(c)|)\) of the modified ones. Indeed we use
+the same choices in Lemma~\ref{lem:phase} for both fields.
+On the right we can include \(a_0\) divided by a small fixed
+constant as a parameter. On the left \(K^2a_0/s^2\) has bounded
+\(a_0\)-derivative near \(s=1\), with \(K\) fixed.
+We need only these fixed positive slope intervals and the two
+regular transitions. The original section points are connected
+by the lower passage since \(\mapB(c)=c\).
+Throughout that passage \(X=tY\) is bounded and
+\(x=DX+E(Y-cX)-h\) is uniformly close to \(Y=-1/w\), hence is
+bounded between two strictly negative constants. The duration
+tends to infinity by \eqref{eq:bottom}. Variation of constants
+in \eqref{eq:yprime} now gives
+\[
+             y_R=\alpha y_L+\beta h+O(|G(c)|),
+                  \qquad 0<\alpha\le1,\quad\beta\asymp1 .
+\]
+The two signs imply \(|h|\lesssim |G(c)|\).
+Since \(\linepol'(s)\to-1\) near 1, this proves
+\eqref{eq:ccompare}, hence \(|G(c_I)|\lesssim\exp(-\pi/\eps)\).
+
+\topic{Excluding equality}
+If \(G(c_I)=0\), then \(G(c)=0\) by \eqref{eq:ccompare}
+and \(G'=o(1)\) near 1. Write \(G(s)=\delta(s-c)Q_2(s)\)
+with \(Q_2\) monic quadratic. Both \(Q_2(l)\) and \(Q_2(r)\)
+are positive. Put
+\[
+ \theta=\frac{r-c}{c-l}=\frac1{c-l}\int_l^c|\mapB'(s)|\dd s,
+ \qquad V_*=\frac{Q_2(r)}{Q_2(l)},\qquad T_*=\frac{\Delta^2}{Q_2(l)}.
+\]
+Then \(\theta\to0\), \(b/a=\theta V_*\), and
+\eqref{eq:upperder} gives
+\begin{equation}\label{eq:Vcontrol}
+             V_*\le\frac{|\mapB'(l)|}{p_*\theta}(1+o(1)).
+\end{equation}
+For \(l\to0\) this is \(O(l^{-1/2})\), using
+Lemma~\ref{lem:B} on \([1/3,2/3]\) for the mean in \(\theta\).
+For \(l\) bounded away from zero and one, \(V_*\le1+o(1)\),
+since \(\int_l^1 s\exp(s)\dd s=(1-l)\exp(l)\).
+
+If \(l\to1\), then \(V_*\le1+o(\Delta)\). Indeed the relative
+error in \eqref{eq:Vcontrol} is \(o(\Delta)\) by
+\eqref{eq:upperder}, because \(a+b=o(\Delta)\).
+By \eqref{eq:Bder}, \(\theta/|\mapB'(l)|=1+(1+o(1))(c-l)\),
+and \(c-l\sim\Delta,\ 1-p_*\sim\Delta\). These terms cancel
+to first order.
+
+Using \(\Delta Q_2'(l)/Q_2(l)=V_*-1-T_*\) in \eqref{eq:ABCD} gives
+\begin{align*}
+ C_0-D_0+3B_0
+   &=h_*^2((1-\theta)V_*-\theta)+h_*(1-\theta+V_*)\\
+   &\quad+3\theta h_*^3 V_*-h_*(1-h_*\theta)T_* .
+\end{align*}
+Dropping the last term gives an increasing affine function of
+\(V_*\) with slope \(O(h_*)\). Its value at one is at most
+\(h_*^2+2h_*\), since \(3h_*^2-2h_*-1\le0\).
+Thus the expression is less than three in all three limits of
+\(l\). Near one we use \(3-h_*^2-2h_*\asymp\Delta\), and near zero
+the whole upper bound is \(O(\sqrt l)\). This contradicts
+\eqref{eq:pair}, completing the proof of
+Proposition~\ref{prop:key} when \(q=0\).

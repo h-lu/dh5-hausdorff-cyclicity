@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+ \draw[axes] (0,0)--(10.4,0) node[right]{\(\beta\)};
+ \draw[axes] (0,0)--(0,3.3) node[above right]{\(R/(1+R)\)};
+ \draw[guide] (2.25,0)--(2.25,1.64);
+ \draw[guide] (7.05,0)--(7.05,2.98);
+ \draw[<->,thin] (2.25,.31)--(7.05,.31) node[midway,above] {\(W\)};
+ \draw (2.25,.07)--(2.25,-.07) node[below] {\(\beta_f\)};
+ \draw (7.05,.07)--(7.05,-.07) node[below] {\(\beta_b\)};
+ \draw[ember,line width=1pt,dashed] (2.25,1.64) .. controls (2.25,2.42) and (4.99,2.71) .. (7.05,2.98);
+ \draw[ocean,line width=1.15pt] (2.25,1.64) .. controls (2.25,.78) and (5.35,.83) .. (9.96,.61);
+ \node[ember] at (4.55,3.13) {repelling};
+ \node[ocean] at (5.0,1.32) {attracting};
+ \fill[ink] (2.25,1.64) circle(2.1pt) node[left=3pt]{fold};
+ \draw[ember,fill=white,line width=.9pt] (7.05,2.98) circle(2.45pt)
+    node[ink,right=5pt,align=left]{singular\\limit};
+\end{tikzpicture}

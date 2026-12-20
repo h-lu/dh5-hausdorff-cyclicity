@@ -1,0 +1,268 @@
+\section{Attraction and the two exceptional limits}\label{sec:passage}
+
+We now prove Proposition~\ref{prop:key}. For \(0<q<1\), a
+single integral over the periodic orbit suffices. At \(q=0\) the
+angular polynomial \(G\) tends to zero, and at \(q=1\) the
+polynomial \(H\) tends to zero. In these two cases we shall need
+to compare parts of the return separately.
+
+\subsection{The multiplier for \texorpdfstring{\(0<q<1\)}{0 < q < 1}}
+We use \(\log r\) as the transverse coordinate. Its scalar equation
+follows from \eqref{eq:polar2}. The first variation solves a linear
+scalar equation, so integration gives the logarithm of the multiplier.
+For any constant \(\alpha\) this logarithm equals
+\begin{equation}\label{eq:logmult}
+ \int_0^{2\pi}\frac{r(F-g_0)}{\eps(r+g_0)^2}\dd\theta
+ =\int_0^{2\pi}
+  \frac{\eps g_0'-r-\alpha(r+F)}{\eps(r+g_0)}\dd\theta .
+\end{equation}
+Indeed \(r(F-g_0)/(r+g_0)=-\eps r'-r\), and we add the
+derivatives of \(\log(r+g_0)\) and \(\alpha\log r\), whose
+integrals vanish. On the two halves \(s=\tan\theta/\eps\) gives
+\(r=\eps|\cos\theta|U\) or \(\eps|\cos\theta|V\), respectively.
+Using \(d\theta=\eps\dd s/M\) we obtain the integral over
+\(\R\) of
+\begin{equation}\label{eq:integrands}
+ \frac{Z-(1+\alpha)U}{MU+G}+
+ \frac{-Z-(1+\alpha)V}{MV-G},\qquad
+ Z=G'-\alpha P-(3+\alpha)esG/M.
+\end{equation}
+We will use \(\alpha\) to keep the integrand bounded above where
+one of the denominators in \eqref{eq:integrands} becomes small.
+
+\begin{lemma}\label{lem:interior}
+If \(a_1\to q\in(0,1)\) along a sequence of marked orbits, their
+multipliers tend to zero.
+\end{lemma}
+
+\begin{proof}
+Passing to a subsequence we have \(G\to q(s-c_0)\) and
+\(H\to(1-q)s+qc_0\) on compact sets, \(0\le c_0\le1\).
+Each has just one real root, say \(c,s_0\), respectively, by
+Lemma~\ref{lem:roots}. At \(s_0\) we will use
+\begin{equation}\label{eq:tangent}
+ 0\le \frac{U''}{U}
+   =\left(\frac{m_1}M\right)^2-\left(\frac{m_1}M\right)'
+          -\frac{H'}{M(MU+G)} .
+\end{equation}
+This follows by differentiating
+\(U'/U=-m_1/M-H/[M(MU+G)]\) at \(H=0\).
+Since \(H'(s_0)\to1-q\), the inequality in \eqref{eq:tangent}
+gives \(MU+G\ge1-q-o(1)\) there. Both gauges are bounded
+at \(s_0\) by the proof of Lemma~\ref{lem:roots} and we can take
+locally uniform limits using \eqref{eq:bounds}.
+
+On compact sets away from \(c_0\) both denominators in
+\eqref{eq:integrands} stay bounded below. A vanishing limiting
+denominator would require a nonzero limiting \(u\), hence a
+limiting zero of \(H\) by \eqref{eq:slope} and the slope bounds.
+For \(U\) this contradicts \eqref{eq:tangent} and equicontinuity.
+For \(V\) it would require a positive limiting \(G\) at a
+nonpositive slope.
+
+If \(c_0>0\), take \(\alpha=G'(c)/P(c)\). Near \(c_0\),
+\(|Z|\lesssim|s-c|\asymp|G|\). By \eqref{eq:slope} and
+\eqref{eq:bounds}, \(MU+G\gtrsim U\) since \(P\) stays positive.
+Likewise \(MV-G\gtrsim V\) for small \(V\), and for \(V\)
+bounded below this follows by shrinking the neighborhood.
+Both denominators therefore dominate \(|G|\).
+If \(c_0=0\), take \(\alpha=1\). Near zero \(Z>0\), so the
+second term is negative and the first denominator is bounded
+below by \eqref{eq:tangent} and equicontinuity.
+In either case the integrand is bounded above on each fixed
+compact interval.
+
+It remains to find the contribution from the two tails.
+In both choices \(\alpha\) has a strictly positive finite limit, and
+\(Z=-\alpha s+O(1)+o(1)|s|\) uniformly on \(\R\). For example,
+the coefficients of \(MZ\) in ascending order are
+\begin{equation}\label{eq:coeffZ}
+ \begin{gathered}
+ a_1,\quad 2a_2-\alpha-(3+\alpha)ea_0,\quad
+ (3+\alpha)\delta-(2+\alpha)ea_1,\quad
+ -e\big((1+\alpha)a_2+\alpha\big).
+ \end{gathered}
+\end{equation}
+At large fixed \(N\), \(G(-N)<0<G(N)\). By \eqref{eq:slope},
+\(U'(-N)\le o(1)\) implies \(U(-N)\ge N-o(1)\), and
+\(V'(N)\le1+o(1)\) implies \(V(N)\ge N-1-o(1)\).
+Convexity and the bounds at zero then give
+\(U(s)\ge(1-C/N)|s|\) on \(s\le-N\) and the same lower bound
+for \(V(s)\) on \(s\ge N\), with \(C\) independent of large \(N\).
+On the negative tail we thus have \(0<Z\le(\alpha+1/2)U\).
+Since \(G<0\), the sum in \eqref{eq:integrands} is at most
+\(-1/(2M)\). On the positive tail use \(V,-Z\) in place of
+\(U,Z\). For fixed \(N\) we obtain the upper bound
+\[
+       O_N(1)-\int_{|s|\ge N}\frac{\dd s}{2(1+es^2)}
+                    =O_N(1)-\frac{\pi}{2\eps}
+\]
+for the logarithm of the multiplier. This proves the lemma.
+\end{proof}
+
+\subsection{Following a slow motion exactly}\label{sec:phase}
+At either endpoint the time spent near a line can be arbitrarily
+large. Replacing the speed by a leading approximation over this
+whole time would give no relative control on a small displacement.
+We instead assign to each nearby point a position on the line
+whose trajectory it tracks. We call this position its \emph{phase}.
+For example, for \(s'=f(s)+u f_1(s,u),\ u'=-u\) with \(f'\)
+small, let \(\Phi_T\) be the flow of \(f\). The phase at time
+zero is \(\lim_{T\to\infty}\Phi_{-T}(s(T))\). It moves exactly
+with speed \(f\), even near a multiple zero of \(f\).
+
+We record the version needed on intervals that may grow in a
+logarithmic coordinate. In its statement the compact variables
+\(b\) simply record the quantities on which the coefficients depend.
+
+\begin{lemma}\label{lem:phase}
+Let \(b=b(r)\) satisfy \(db/dr=E(b)\) and consider
+\begin{equation}\label{eq:fastslow}
+ r'=f(b)+w f_1(b,w),\qquad w'=-k(b,w)w,\qquad k\ge1/2 .
+\end{equation}
+Suppose that on a slightly enlarged box of \(b\)-values and
+\(|w|\) small the functions have uniformly bounded derivatives
+through order seven, and that \(\|f\|_{C^1}\) is sufficiently small.
+There is a change
+\(\bar r=r+w\,a(b,w)\), with uniformly bounded \(C^3\) norms
+of \(a\), such that
+\[
+                       \bar r'= f(b(\bar r)).
+\]
+It holds where both sets of coordinates are in the original box.
+One may take \(b=r\) on a bounded interval. Constant parameters
+can be included among \(b\) after scaling. The same assertion
+holds in reverse time with both signs reversed.
+\end{lemma}
+
+The proof in Appendix~\ref{app:projection} explains the extensions
+at the ends of the boxes. We use this local change only on passages
+where the original equations hold. In particular the projected
+trajectory cannot cross a zero of its scalar velocity.
+
+\subsection{The transition near a horizontal direction}\label{sec:turn}
+Two different rescalings below lead to the same local problem.
+The ordinate of a convex graph enters close to zero. It can stay
+small, or it can turn upwards, possibly after passing near a
+saddle. The following result isolates the alternatives. Time in
+this lemma is the rescaled time, and \(t\) is a spatial coordinate.
+
+\begin{lemma}\label{lem:turn}
+Let smooth planar fields converge in \(C^3\) on compact sets to
+\begin{equation}\label{eq:turn}
+ t'=A-bt+z,\qquad z'=tz+H_0,\qquad
+ b,H_0\ge0,\qquad\max(|A|,b,H_0)=1 .
+\end{equation}
+Suppose arcs with \(t'>0\) converge as nonnegative convex graphs
+locally uniformly on \(\R\) to \(z=Z(t)\). If \(H_0=0\), suppose
+\(Z=0\) for all sufficiently negative \(t\). Then precisely the
+following alternatives are possible.
+\begin{itemize}
+\item If \(b=H_0=0\), then \(A=1\) and \(Z=0\) everywhere.
+\item If \(H_0=0,\ b>0,\ A>0\), the limiting graph follows the
+stable branch to the saddle \((A/b,0)\) and leaves on its unstable
+branch.
+\item In all other cases that occur, the divergence is strictly
+negative at each stationary point of the limiting graph. Between
+transverse sections at regular points on either side of such points
+in a fixed compact interval, the forward transition derivatives along
+the chosen arcs are bounded. Here the parametrized sections
+converge in \(C^1\) to regular transverse sections, so their
+coordinates remain uniformly regular.
+\end{itemize}
+In the last two cases \(Z(t)/t^2\to1/2\) as \(t\to+\infty\).
+\end{lemma}
+
+\begin{proof}
+Convexity bounds the slopes locally by secants. Thus
+\(a(t)=A-bt+Z(t)\ge0\) and \(a(t)=0\) implies \(tZ(t)+H_0=0\).
+Where \(a>0\) the ordinary graph equation holds. For \(H_0>0\)
+all zeros of \(a\) are negative, and \(Z>0\) for \(t>0\), since
+a zero there would have positive derivative. If \(H_0=b=0\),
+the incoming graph gives \(A=1\), and uniqueness gives \(Z=0\).
+
+For \(H_0=0,\ b>0\), uniqueness from the left gives zero up to
+\(T=A/b\), and \(Z(t)\ge b(t-T)>0\) to the right. If \(T<0\)
+the graph would be decreasing on \((T,0)\), an impossibility.
+For \(T>0\), the incoming and outgoing orbits meet the hyperbolic
+saddle in their closures and hence lie on its separatrices.
+For \(T=0\) the divergence \(t-b\) is negative at the only
+possible stop. Whenever the outgoing graph is positive,
+\(Z'\ge t Z/(1+Z)\) for large \(t\). This first gives at least
+quadratic growth, then substitution gives \(Z'/t\to1\).
+
+For the derivative bound, the transverse derivative is the
+exponential of the integrated divergence times the incoming
+to outgoing ratio of transverse fluxes. This follows by applying
+the determinant variational equation to the velocity and a
+variation of the initial point. The flux ratio is bounded for
+sections converging in \(C^1\) to transverse sections with regular
+coordinates. Where the divergence can be positive, \(t'\) is
+bounded below on the compact passage. The time spent there is
+therefore bounded.
+\end{proof}
+
+We will also use a uniform estimate when a saddle is present.
+It is useful to retain the actual ratio of the eigenvalues, which
+may approach one.
+
+\begin{lemma}\label{lem:saddle}
+Consider a smooth family of planar fields near a hyperbolic
+saddle, with transverse entry and exit sections in one sector
+bounded by a stable and an unstable branch. Measure distance from
+the branches into the sector in regular \(C^3\) coordinates
+depending \(C^3\) on the field, with regular transverse limits.
+The forward map has the form
+\[
+      D(v)=A_s v^\nu(1+O(v^\sigma)),\qquad A_s\asymp1 ,
+\]
+where \(\nu\) is the absolute stable eigenvalue divided by the
+unstable eigenvalue. The error has the same bound after one
+or two applications of \(v\partial_v\), for some \(\sigma>0\)
+uniform near a fixed saddle. For inverse passage the eigenvalue
+ratio is reversed.
+\end{lemma}
+
+\begin{proof}
+We first recall why the invariant curves can be straightened
+uniformly. In eigenvector coordinates the field near the saddle is
+\((\lambda x,-\kappa y)+N(x,y)\), with \(\lambda,\kappa>0\)
+bounded away from zero and \(N\) vanishing to second order.
+For a small prescribed \(y(0)=y_0\), a solution \(z=(x,y)\)
+staying near zero in forward time satisfies
+\[
+ \begin{aligned}
+ x(t)&=-\int_t^\infty\exp(\lambda(t-s))N_1(z(s))\dd s,\\
+ y(t)&=\exp(-\kappa t)y_0+
+         \int_0^t\exp(-\kappa(t-s))N_2(z(s))\dd s.
+ \end{aligned}
+\]
+On a small ball of bounded continuous functions the right sides
+are a uniform contraction, since \(\|DN\|\) is small there.
+Iteration from zero preserves decay at infinity. The fixed point
+depends smoothly on \(y_0\) and the parameters by the implicit
+function theorem. Derivatives of the exponential kernels introduce
+only polynomial factors in the time differences. The graph of
+\(x(0)\) over \(y_0\) is the local stable branch. Reversing time
+gives the unstable branch. Their tangent axes are transverse.
+
+Straighten both curves and use the increasing unstable coordinate
+\(x\) as independent variable. In the positive
+quadrant \(d\log y/d\log x=-a(x,y)\), where \(a(0,0)=\nu>0\).
+The changes \(y\mapsto y\exp B(y)\), \(x\mapsto x\exp C(x)\)
+with \(1+yB'=\nu/a(0,y)\), \(1+xC'=a(x,0)/\nu\) normalize the
+coefficient to \(\nu\) on both axes. Indeed the new coefficient is
+\(\nu^2a(x,y)/(a(x,0)a(0,y))\), with the old coordinates on
+the right. Its difference from \(\nu\) vanishes on both axes
+and is \(O(xy)\), also after differentiation in \(\log x,\log y\). For entry at \(x_0\)
+with fixed \(y\) and exit at fixed \(x_1\),
+\(y\lesssim(x_0/x)^{\nu_{\min}/2}\) with a uniform lower bound
+\(\nu_{\min}>0\). Hence \(\int_{x_0}^{x_1}xy\dd\log x=O(x_0^\sigma)\)
+for \(0<\sigma<\min(1,\nu_{\min}/2)\). The first variation of
+\(\log y\) in \(\log x_0\) is bounded, since the coefficient in its
+linear equation is \(O(xy)\) and the initial end term is bounded.
+The second variation has the same coefficient and an \(O(xy)\)
+forcing. Differentiating the integrated error therefore preserves
+the bound twice, including the lower endpoint terms. Exponentiation
+and regular changes of section prove the formula.
+\end{proof}

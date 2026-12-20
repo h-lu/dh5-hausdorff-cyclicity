@@ -1,0 +1,551 @@
+\section{The passage along the finite line when \texorpdfstring{\(q=1\)}{q = 1}}\label{sec:line}
+
+There is a second way for contraction to be lost. In the coordinates
+\eqref{eq:projected} the limiting line \(y=0\) attracts transversely
+for \(x<0\) and repels for \(x>0\). A periodic orbit can follow both
+parts of this line. To determine its multiplier we will compare the
+time it spends on either side, in a clock for which the transverse
+motion is exactly exponential.
+
+\subsection{Where the orbit leaves the line}
+At the unique real root \(c\to0\) of \(G\), the affine maps in
+\eqref{eq:affine} satisfy \(x\to X+Y,\ y\to1+Y\).
+We compute the quadratic coefficients in \eqref{eq:projected}
+for any real root with \(D\ne0\). Substituting \(X=(x+h-EZ)/D\),
+\(Z=M(y-1)/D\) and using \(1-2\delta c=E-G''(c)/2\), we find
+\begin{equation}\label{eq:projcoef}
+ \begin{aligned}
+ p&=P(c)/D,\qquad k=1-p=G'(c)/D,\\
+ B&=(M/D)(2k E-G''(c)/2),\\
+ C&=(M/D)^2(-kE^2+E G''(c)/2-D\delta).
+ \end{aligned}
+\end{equation}
+For the root near zero at \(q=1\) we have
+\(p,d,j,h\to0,\ f\to1,\ B\to2,\ C\to-1\), and
+\begin{equation}\label{eq:gapproj}
+ 0< -B^2-4kC
+   =(M/D)^2\big(4G'(c)\delta-(G''(c)/2)^2\big)=O(e).
+\end{equation}
+Indeed the quadratic factor of \(G\) after removal of \(s-c\)
+has negative discriminant, and \(\delta=O(e)\). The strict
+inequality in \eqref{eq:gapproj} is the condition for a single
+real direction in \cite[(7.1)]{Ger}.
+
+The marked equilibrium is \((-h,1)\). The disk is contained in
+\(y>0\), since \(y=0\) is invariant or has transverse velocity of
+constant sign. Moreover \(\mu=\max\{|d|,\sqrt{|j|},|h|^{1/3}\}>0\).
+Otherwise the divergence of the field multiplied by \(y^{-1-2p}\)
+would be \(B y^{-2p}>0\) throughout the disk.
+
+For the limiting shape, first use \eqref{eq:slope} with \(G\to s\).
+As in Section~\ref{sec:infinity}, we may pass to locally uniform
+limits \(U_0,V_0\) using \eqref{eq:bounds} and the bounds at a root
+of \(H\). We have \(V_0\ge\max(s,0)\). Strict inequality would give
+\(V_0'=-V_0<0\), so \(V_0=\max(s,0)\). Similarly \(U_0\ge(-s)_+\),
+with \(U_0'=-U_0\) wherever the inequality is strict. Since
+\(U_0'\ge-1\) in the sense of secants, we have \(U_0=-s\)
+for \(s<-1\), and \(U_0+s\) is nondecreasing. Thus either
+\(U_0=(-s)_+\), or for some \(s_*=-1/(1+\ell)\), \(0\le\ell<\infty\),
+\[
+ U_0(s)=-s\quad(s\le s_*),\qquad
+ U_0(s)=-s_*\exp(s_*-s)\quad(s>s_*).
+\]
+We write \(\ell=\infty\) in the first case.
+
+In the \((x,y)\)-plane the limiting lower graph follows \(y=0\)
+up to \(x=\ell\). For finite \(\ell\) its continuation is
+\begin{equation}\label{eq:departure}
+ x=(\ell+(\ell+1)t)\exp t,\qquad
+ y=1+(-1+(\ell+1)t)\exp t,\qquad t>0.
+\end{equation}
+Indeed the limiting field divided by \(y\) is
+\((1+2x-y,x)\), and \eqref{eq:departure} starts at \((\ell,0)\).
+It gives the boundary from \(X=1/U_0(s),\ Y=sX\) with
+\(s=s_*+t\). For \(X\ne0\) the tests for inclusion in the
+disk are \(XU(Y/X)<1\) on the right and \(-XV(Y/X)<1\)
+on the left. For \(X<0\) the limiting test function is \((1-y)_+\).
+For \(X=x-y+1>0\) put \(s=(y-1)/X\). When \(\ell\) is finite
+the limiting test function \(XU_0(s)\) is continuous and at fixed
+\(x\) satisfies
+\[
+ \partial_y(XU_0(s))=-U_0(s)+(1+s)U_0'(s)=
+ \begin{cases}
+ -1 & s<s_*,\\
+ -(2+s)U_0(s) & s>s_* .
+ \end{cases}
+\]
+Both expressions are negative. Since \(\partial_y s=x/X^2\),
+there is at most one junction for \(x\ne0\). For \(x=0\) we have
+\(s=-1\) and \(XU_0(s)=1-y\), even when \(s_*=-1\).
+Hence the test function decreases strictly. When \(\ell=\infty\)
+it is simply \((1-y)_+\). Thus the tests give
+strict inclusion above the graph and strict exclusion below
+it. If \(X=0\), then \(y=1+x\). A point there above the graph
+is interior by convexity, and one below it has \(y<0\).
+Consequently on every compact \(x\)-interval the lower graphs
+converge uniformly by convexity and the upper graphs tend
+uniformly to infinity. Along the lower graph \(\dot x>0\).
+The right intersection with \(y=1\) has abscissa tending to
+\begin{equation}\label{eq:Rlimit}
+       R_0(\ell)=(1+\ell)\exp(1/(1+\ell))\ge \exp(1)
+\end{equation}
+with \(R_0(\infty)=\infty\). The three profiles in
+Figure~\ref{fig:line} illustrate how the position of departure
+determines this crossing.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/line}
+\caption{The graphs \eqref{eq:departure} for \(\ell=0,1.2,2.6\).
+The dots at height one mark the abscissae \eqref{eq:Rlimit}.}
+\label{fig:line}
+\end{figure}
+
+\subsection{A transverse coordinate on each side of zero}
+We want to follow the orbit from distance of order \(\mu\) from
+zero to a distance that may tend to infinity. On either side write
+\[
+ x=\pm\xi,\quad r=\log\xi,\quad \rho(\xi)=\frac{\xi^2}{1+\xi},
+ \qquad w=y/\rho(\xi).
+\]
+Near zero the natural height is of order \(x^2\), as in
+\eqref{eq:departure} for \(\ell=0\). At infinity a section of
+constant small \(w\) has nearly constant direction. The independent
+variable \(dT=x\dd t\) increases backwards on the left. Put
+\[
+ v=(1+\xi)^{-1},\qquad a=\pm d/\xi,\quad J_0=j/\xi^2,\quad
+ H_1=\pm h/(\xi\rho(\xi)).
+\]
+Then the equations are
+\begin{equation}\label{eq:strip}
+ \begin{aligned}
+ r_T=F&=p+a+J_0+(fv\pm B(1-v))w+C(1-v)^2w^2,\\
+ w_T&=(1-(1+v)F)w+H_1 .
+ \end{aligned}
+\end{equation}
+We will use \(s\) for a positive section coordinate in this and
+the next section. The slope of \eqref{eq:slope} will no longer
+be needed here.
+
+\begin{lemma}\label{lem:clock}
+Fix \(\omega>0\) sufficiently small and then \(K\ge K_0(\omega)\)
+sufficiently large. For all sufficiently late terms of the
+sequence, on \(\xi\ge K\mu/2,\ |w|\le2\omega\)
+there is an invariant graph
+\(w_0=H_1 k_0\), \(k_0=-1+O(|p|+|a|+|J_0|+|H_1|)\).
+There are coordinates
+\[
+              W=y-\rho(\xi)w_0,\qquad \log s=r+O(w-w_0)
+\]
+and a positive change of \(T\)-time to \(\tau\) such that
+\begin{equation}\label{eq:drift}
+ \frac{dW}{d\tau}=W,\qquad
+ \frac{d\log s}{d\tau}=D_\pm(s)
+       =p\pm\frac d s+\frac j{s^2}
+                +O\left(\frac{|h|(1+s)}{s^3}\right).
+\end{equation}
+The error has this bound also after two derivatives in \(\log s\).
+On \(w=\omega\), \(s\) increases with \(\xi\), and \(W=b_\pm(s)\)
+with \(b_\pm(s)\asymp\rho(s)\). The quotients \(b_\pm/\rho\)
+are uniformly \(C^3\) functions of \(v,a,J_0,H_1\) evaluated at
+\(s\), and of the field coefficients, up to their limiting values.
+In particular
+\begin{equation}\label{eq:blarge}
+   b_\pm(s)=c_\pm s(1+O(1/s)),\qquad c_\pm\asymp1,\quad s\to\infty ,
+\end{equation}
+with the same bound on the error after two derivatives
+in \(\log s\).
+\end{lemma}
+
+\begin{proof}
+We first construct the graph. The \(r\)-derivatives of
+\(v,a,J_0,H_1\) are \(-v(1-v),-a,-2J_0,-(2+v)H_1\).
+Substitution of \(w=H_1 k_0\) into \eqref{eq:strip} gives
+\[
+                      (k_0)_T=(1+F)k_0+1 .
+\]
+To obtain a bounded solution over the base variables, scale
+\(a,J_0,H_1,p\) by a common small bound \(\iota\), dividing them
+by \(\iota\). Include the other coefficients as constant base
+variables. Write \(b\) for the resulting variables including \(v\)
+and \(E_0(b)\) for their \(r\)-derivatives. On a slightly enlarged
+compact box, \(F(b,H_1 k)\) is \(O(\iota)\) with all fixed-order
+derivatives for \(|k+1|\le1/2\). We extend \(E_0,F(b,H_1 k)\)
+with cutoffs, retaining these bounds.
+
+Given a trial function \(k(b)\), solve \(b'=E_0 F(b,H_1 k(b))\)
+and replace \(k\) at the initial point by
+\begin{equation}\label{eq:graphfixed}
+        -\int_0^\infty\exp\left(-T-\int_0^T
+                          F(b(u),H_1 k(b(u)))\dd u\right)\dd T .
+\end{equation}
+On functions with \(|k+1|\le1/2\) and Lipschitz constant at most
+one this is a contraction in the supremum norm. Indeed the change
+of the flow is bounded by \(C\iota T\exp(C\iota T)\) times the
+change of function. The integrand is bounded by
+\(\exp(-(1-C\iota)T)\). The image differs from \(-1\) by
+\(O(\iota)\) also in Lipschitz norm. More generally, for smooth
+inputs with derivatives up to order ten bounded by one, this
+difference is \(O(\iota)\) in \(C^{10}\). To see this, successive
+differentiation of the flow equation bounds its derivatives up to
+that order by a polynomial in \(T\) times \(\exp(C_{10}\iota T)\).
+Each differentiated inner integral in \eqref{eq:graphfixed}
+has an additional factor \(\iota\). Thus iteration from \(-1\)
+and local compactness give a \(C^9\) fixed point for small enough
+\(\iota\). Shifting time in \eqref{eq:graphfixed} gives invariance.
+When \(p=a=J_0=H_1=0\) the base is stationary and \(k_0=-1\).
+
+Let \(y_0=\rho w_0\). Since \(y_T=y\pm h/\xi\), subtraction of
+the graph equation gives exactly
+\[
+ W_T=W\left(1-\frac{(y_0)_r}{\rho}
+                    \frac{F(b,w)-F(b,w_0)}{w-w_0}\right)=W\,L_0 .
+\]
+Here \((y_0)_r/\rho=H_1((k_0)_r-k_0)\), with the factor in
+parentheses bounded in \(C^8\). Thus \(L_0=1+O(H_1)\), and
+the divided difference of \(F/L_0\) in \(w\) is bounded in
+\(C^7\). Set \(d\tau=L_0\dd T\). Then
+\((w-w_0)_\tau=(1-(1+v)F/L_0)(w-w_0)\).
+In decreasing \(\tau\) this is contraction. Lemma~\ref{lem:phase}
+applies with \(r_\tau=F/L_0\), since on the graph the \(C^1\)
+norm in the scaled variables is \(O(\iota)\). It gives a phase
+\(\log s\) whose speed equals \(F/L_0\) on the graph at \(s\).
+This proves \eqref{eq:drift}, including the derivative bounds.
+The coordinates have triangular, invertible derivative on the
+graph in \(r,w-w_0\). For \(w=\omega\) we have
+\(d\log s/dr=1+O(\omega+|H_1|)\). Choose \(\omega\) small and
+then \(K\) large enough that \(|H_1|\ll\omega\) throughout the
+chart. Solving for \(\xi/s\) by the implicit function theorem
+gives the asserted regularity of \(b_\pm/\rho\) and
+\eqref{eq:blarge}.
+\end{proof}
+We fix the strip width \(\omega\) first and then a sufficiently
+large \(K\) as in Lemma~\ref{lem:clock}. Put \(s_b=K\mu\).
+Follow an orbit from \(s=s_b\) to \(w=\omega\)
+in increasing \(\tau\), with final phase \(Z>s_b\).
+By uniqueness for the phase equation, \(D_\pm>0\) on \([s_b,Z]\).
+Equation~\eqref{eq:drift} gives the incoming value of \(W\) as
+\begin{equation}\label{eq:Fside}
+ F_\pm(Z)=b_\pm(Z)\exp(-I_\pm(Z)),\qquad
+ I_\pm(Z)=\int_{s_b}^Z\frac{\dd s}{sD_\pm(s)} .
+\end{equation}
+For functions of a positive section coordinate \(Z\), we now
+use a dot for \(d/d\log Z\). Since
+\(\dot b_\pm/b_\pm\) is bounded and \(D_\pm\) uniformly small,
+\begin{equation}\label{eq:modified}
+ \dot F_\pm=-F_\pm/\widetilde D_\pm,\qquad
+ \widetilde D_\pm=\left(\frac1{D_\pm}-\frac{\dot b_\pm}{b_\pm}\right)^{-1}>0 .
+\end{equation}
+In particular both functions \(F_\pm\) decrease. We will often use
+\begin{equation}\label{eq:predominance}
+      \frac{I_\pm(Z)}{1+\log(Z/\mu)+|\log D_\pm(Z)|}
+            \longrightarrow\infty\qquad (Z/\mu\to\infty).
+\end{equation}
+Indeed the drift tends uniformly to zero on
+\([\sqrt{\mu Z},Z]\), by \eqref{eq:drift}. On the last unit
+interval in \(\log s\) its derivative has a bound \(a=o(1)\).
+For \(d_0=D_\pm(Z)\to0\), the lower bound
+\(\int_0^1(d_0+a t)^{-1}\dd t\) dominates \(|\log d_0|\) by an
+unbounded factor. For \(a\le\sqrt{d_0}\) the integral is at
+least \(1/(2\sqrt{d_0})\), and otherwise it is at least
+\(|\log d_0|/(2a)\).
+
+\topic{Existence of the sections}
+On the left start at any fixed \(x<0\) on the lower graph,
+where \(w\to0\). Towards zero the graph stays below \(w=\omega\)
+down to \(\xi=K\mu/2\), since \(w_T>0\) at that boundary
+and \(T\) decreases in forward physical time. In the opposite
+direction the orbit must reach \(w=\omega\). Indeed by convexity
+\(\xi\) first increases and then decreases to its starting value
+on the upper graph, whose height tends to infinity. Up to the
+first such exit the chart applies. Denote the phase there by
+\(s_-\). We have \(s_-\to\infty\) by convergence on every fixed
+compact interval in \(x<0\). In particular the arc crosses \(s=s_b\)
+and \eqref{eq:Fside} applies. On the right the same argument,
+now in forward physical time from \(0<x<\ell\), works for
+\(\ell>0\). The phase \(s_+\) at this right exit then stays bounded
+away from zero. For \(\ell=0\) we still have to decide whether
+there is a right passage at this scale.
+
+\subsection{Expansion on the upper arc}
+From the right to the left the orbit passes close to a double
+direction at infinity. The increase in size there will be the
+same, to leading order, for all the arcs we compare. We need
+also the next term when both ends go to infinity.
+
+\begin{lemma}\label{lem:top}
+There is a factor \(\mathfrak B>0\), depending on the field, with
+\(\log\mathfrak B\gtrsim1/\eps\). Starting on \(y=1\) at abscissa
+\(R\) on the right, the left phase satisfies \(s_-/\mathfrak B\to R\)
+in \(C^2\) on compact subintervals of \(2<R<\infty\).
+Starting on the right at \(w=\omega,\ s_+/\mu\to\infty\), write
+\(s_-=\mathcal T(s_+)\) and \(L=d\log s_-/d\log s_+\).
+Then \(L>0\) and the following estimates hold.
+\begin{align}
+ &\mathcal T(s_+)/\mathfrak B\longrightarrow R_0(s_+)
+ \quad\text{in }C^2\text{ on compact subintervals of }(0,\infty),
+                                                        \label{eq:topfinite}\\
+ &\mathcal T(s_+)/\mathfrak B=s_++C_*+O(1/s_+),\qquad
+                      C_*\to2\quad(s_+\to\infty),          \label{eq:toplarge}\\
+ &\mathcal T(s_+)/\mathfrak B\to\exp(1),\quad
+ s_+^3\lesssim L\lesssim s_+,\quad |\dot L/L|\lesssim1\quad(s_+\to0).
+                                                        \label{eq:topsmall}
+\end{align}
+The error in \eqref{eq:toplarge} has the same bound under two
+derivatives in \(\log s_+\).
+\end{lemma}
+
+\begin{proof}
+\topic{The common factor}
+Use \(u=x/y,\ n=1/y\) and time increment \(y\dd t\).
+By \eqref{eq:projected},
+\begin{equation}\label{eq:upperline}
+ u'=-k u^2+B u+C+n(d u+f)+n^2(j-hu),\qquad n'=-un-h n^3 .
+\end{equation}
+Near \(u=1,\ n=0\), time \(-\log n\) gives \(n'=-n\) and
+\(u'=F_0(u)+O(n)\), where \(F_0(u)=(-ku^2+B u+C)/u\).
+On a fixed short interval around 1 the \(C^1\) norm of \(F_0\)
+is small. By Lemma~\ref{lem:phase} there is a phase
+\(\bar u=u+O(n)\) with \(\bar u'=F_0(\bar u)\).
+With this phase chart fixed, choose \(\alpha>0\) small enough
+that both sections \(\bar u=1+\alpha,1-\alpha\) lie in its
+interior for small \(n\). We keep \(\alpha\) fixed as the fields
+vary. Between these sections \(n\) is divided exactly by
+\[
+       \mathfrak B_1=\exp\int_{1-\alpha}^{1+\alpha}
+                            \frac{u\dd u}{ku^2-Bu-C}.
+\]
+By completing the square and using \eqref{eq:gapproj} we find
+\[
+       0<ku^2-Bu-C\lesssim (u-B/(2k))^2+e .
+\]
+Integration over \(|u-B/(2k)|\le\eps\) now gives
+\(\log\mathfrak B_1\gtrsim1/\eps\).
+
+For large \(s_+\), the rest of the transition in \eqref{eq:upperline}
+is regular up to \(n=0\), since \(u\) decreases strictly outside
+the short interval there. The two exit sections at \(w=\omega\)
+have limiting \(u=\pm1/\omega\). On each of them
+\[
+       n=\frac{1+1/\xi}{\omega\xi},\qquad
+       sn=\frac{s}{\xi}\,\frac{1+1/\xi}{\omega} .
+\]
+Thus \(sn\) extends as a positive \(C^3\) function of \(n\) by
+Lemma~\ref{lem:clock}. In particular \(1/s\) and \(n\) are
+regular coordinates at zero on either section.
+
+Let \(n_+,n_-\) be the heights on the right and left sections
+\(w=\omega\). On each regular arc, before and after the passage
+through the phase chart, \eqref{eq:upperline} gives
+\[
+ n_{\rm out}=n_{\rm in}E_\pm,\qquad
+ E_\pm=\exp\int_{\rm arc}(-u-hn^2)\dd t_{\rm chart},
+\]
+where \(t_{\rm chart}\) denotes the time of \eqref{eq:upperline}.
+The arcs have bounded duration and transverse ends for fixed
+\(\alpha,\omega\). Thus the factors \(E_\pm\) are positive and
+\(C^3\) even at \(n_{\rm in}=0\). With \(\zeta=\mathfrak B_1^{-1}\)
+we have \(n_-=\zeta n_+E_+E_-\). Consequently
+\[
+ \frac{\mathcal T(s_+)}{\mathfrak B_1 s_+}
+   =\frac{s_-n_-}{s_+n_+}\,\frac1{E_+E_-}
+   =A(1/s_+,\zeta).
+\]
+The middle expression extends to a positive \(C^3\) function of
+\(1/s_+\), the coefficients and the independent parameter \(\zeta\)
+down to \(\zeta=0\). Set
+\[
+ \mathfrak B=\mathfrak B_1 A(0,\zeta),\qquad
+ C_*=\partial_1\log A(0,\zeta).
+\]
+Taylor expansion in \(z=1/s_+\) gives \eqref{eq:toplarge} apart
+from the limit of \(C_*\). The remainder after the linear term
+of \(A\) is \(O(z^2)\) also after one or two applications of
+\(z\partial_z\). Dividing by \(z\) therefore gives the stated
+\(O(1/s_+)\) bounds.
+
+For bounded \(R>2\) the limiting trajectory after division by \(y\)
+is \(x=R(1+t)\exp t,\ y=1+Rt\exp t\). Its ratio \(u\) decreases
+to 1 since \(R>(2+t)\exp(-t)\). It reaches the first phase section
+transversely, with \(n\) exponentially small in \(1/\alpha\)
+for small \(\alpha\). The remaining regular
+transitions therefore give \(C^2\) dependence of \(s_-/\mathfrak B\)
+up to the limit also for these inputs.
+
+\topic{Identifying the limits}
+The normalized maps extend continuously, with the indicated
+derivatives, in the coefficients and \(\mathfrak B_1^{-1}\)
+at its zero limit. We can evaluate them along the path
+\[
+ p=d=j=h=0,\qquad B=2,\quad C=-1-\kappa^2,\quad f=1+\kappa^2
+ \qquad(\kappa\downarrow0).
+\]
+Although \(\mu=0\) on this path, the variables in \eqref{eq:strip}
+are regular for each \(\xi>0\) and \(D_\pm=0\).
+The phase of either exit is the
+absolute abscissa at \(y=0\) of the trajectory after division
+by \(y\), since it stays constant to the line where \(s=\xi\).
+The divided equations are linear about \((0,1)\), with eigenvalues
+\(1\pm\iu\kappa\). The half-turn on \(y=1\) takes \(R\) to
+\(-R\exp(\pi/\kappa)\). Between \(y=0\) and \(y=1\) we have
+\[
+                  dx/dy=2+(1+\kappa^2)(1-y)/x .
+\]
+For large \(s_+\) the right abscissa at \(y=1\) is therefore
+\(s_++2+O(1/s_+)\). On the left the phase exceeds the absolute
+abscissa on \(y=1\) by \(2+O(1/|x|)\). Taking \(s_+\to\infty\) at fixed \(\kappa\) gives
+\(\mathfrak B=\exp(\pi/\kappa)\) and
+\(C_*=2+2\exp(-\pi/\kappa)\). Hence \(C_*\to2\),
+and \(s_-/\mathfrak B\to R\) for bounded \(R\). At fixed positive
+\(s_+\) the limiting orbit from the right section is
+\eqref{eq:departure} with \(\ell=s_+\), giving \eqref{eq:topfinite}.
+The regular transition to \(y=1\) here may be taken backwards
+if the exit height already exceeds one. In particular
+\(L\to s_+^2/(1+s_+)^2\) on compact positive intervals.
+
+\topic{Exits near zero}
+When \(s_+\to0\) and \(s_+/\mu\to\infty\), let \(x_0\asymp s_+\)
+be the actual right exit abscissa. Then \(d\log x_0/d\log s_+\)
+and its reciprocal and first derivative are bounded by the proof
+of Lemma~\ref{lem:clock}. Up to a fixed small \(x=\eta>0\),
+put \(z=y/x^2\). With derivative in \(\log x\),
+\begin{equation}\label{eq:outward}
+ z'=Q(x,z)=\frac{z+h/x^3}{p+d/x+j/x^2+z(f+Bx+Cx^2z)}-2z .
+\end{equation}
+On \(\omega/2\le z\le1\), \(Q\) is arbitrarily close to
+\(1-2z\) through two derivatives in \(z,\log x\) for small
+\(\eta\) and large \(x_0/\mu\). The strip is invariant and
+contains the initial \(z_0=\omega/(1+x_0)\). Every limiting
+solution on \(0<x\le\eta\) in this strip coincides with
+\eqref{eq:departure} for \(\ell=0\), by contraction from
+arbitrarily small \(x\). From \(\eta\) to \(y=1\) the transition
+is regular with negative derivative in the initial height,
+since the vertical and horizontal sections have opposite
+transverse orientations.
+
+For the derivative in the launch point we have
+\[
+ \frac{\partial z(\eta)}{\partial\log x_0}
+  =\left(\frac{d z_0}{d\log x_0}-Q(x_0,z_0)\right)
+     \exp\int_{x_0}^\eta Q_z(x,z(x))\frac{\dd x}{x}.
+\]
+The first factor is negative and bounded away from zero.
+Since \(-3<Q_z<-1\), the exponential is between constant
+multiples of \(x_0^3\) and \(x_0\). Its logarithmic derivative
+in \(\log x_0\) is bounded, as the first variation at any
+intermediate \(x\) is \(O(x_0/x)\). Combining with the two
+regular sections proves \eqref{eq:topsmall}.
+\end{proof}
+\subsection{The central passage at scale \texorpdfstring{\(\mu\)}{mu}}
+The left part of the return is always strongly contracting.
+We now find the two ways in which a marked orbit could compensate
+for this. We use the common limiting problem of
+Lemma~\ref{lem:turn}.
+
+Take a sequence of nonattracting marked orbits and write
+\[
+ -d/\mu\to b,\qquad j/\mu^2\to A,\qquad h/\mu^3\to H_0,
+ \qquad \max(|A|,|b|,|H_0|)=1.
+\]
+From \(D_-(s)>0\) at \(s=t\mu\) for all large fixed \(t\),
+\eqref{eq:drift} gives \(b\ge0\) by letting \(t\to\infty\).
+At the incoming section \(s_b\) we have
+\[
+        W_-/\mu^2=F_-(s_-)/\mu^2=\exp(-I_-(s_-)+o(I_-(s_-)))
+\]
+by \eqref{eq:predominance}, since \(s_-\to\infty\). Here \(W_\pm\)
+are the values on the corresponding sides. Since on the left
+\(y_0=-h k_0/\xi\), positivity of \(y\) at \(s_b\) gives
+\(H_0\ge0\). The same reasoning applies on any fixed multiple
+of \(\mu\) beyond \(s_b\) by starting the integral there.
+
+If there is a right passage with \(s_+/\mu\to\infty\), then
+\(F_+(s_+)/\mu^2\to0\) as well, since
+\(b_+(s_+)/\mu^2\lesssim(s_+/\mu)^2\). The right versions of the two
+sign tests give \(b\le0,\ H_0\le0\). Positivity of the drifts
+at fixed multiples of \(\mu\) then gives \(A=1\). In particular
+this applies if \(\ell>0\).
+
+To treat all \(\ell\), put \(x=\mu t,\ y=\mu^2 z\) and multiply
+physical time by \(\mu\). We obtain
+\begin{equation}\label{eq:scaledcentral}
+ t'=p t^2+(d/\mu)t+j/\mu^2+z(f+B\mu t+C\mu^2z),
+ \qquad z'=tz+h/\mu^3 .
+\end{equation}
+The limit on compact sets is \eqref{eq:turn}. The rescaled lower
+graphs are locally bounded. On the far left this follows from
+\(w\le\omega\) at \(t=-K\) for every sufficiently large fixed
+\(K\). On each compact \(t\)-interval, \(y=o(1)\) on the lower
+graph. Thus for large \(z\) we have \(t'\ge z/2\) and \(dz/dt\)
+bounded above. Convexity now gives locally uniform convergence
+along a subsequence. If \(H_0=0\), take any fixed \(K'\ge K\)
+and consider the incoming section \(s=K'\mu\) on the left.
+There \(\xi\asymp\mu\), so \(w_0=O(|h|/\mu^3)=o(1)\).
+The incoming estimate gives \(W_-/\mu^2\to0\), whence
+\(w-w_0=W_-/\rho(\xi)\to0\). Thus \(s/\xi\to1\) by
+Lemma~\ref{lem:clock}, and the point on the rescaled graph
+tends to \((-K',0)\). This verifies the remaining hypothesis
+of Lemma~\ref{lem:turn}.
+
+When \(b=H_0=0,\ A=1\), the limiting graph is zero for all
+bounded \(t\). Even for \(\ell=0\) the right exit then satisfies
+\(s_+/\mu\to\infty\). Indeed \(w\to0\) at each fixed \(t\ge K/2\),
+whereas at small fixed \(x>0\) the limit of \(y/x^2\) is close
+to \(1/2\) by \eqref{eq:departure}. Thus the orbit crosses
+\(w=\omega\) beyond every fixed multiple of \(\mu\).
+
+In all remaining cases \(\ell=0\). Choose a large fixed \(M_0\)
+such that at \(t=M_0\) the limiting graph has
+\(1/4<z/M_0^2<3/4\) and \(t'>0\). At the left incoming section
+\(s_b\) the scaled flow is uniformly transverse, increasing \(K\)
+if needed. In fact the limiting value of \(D_-(K\mu)\) has
+leading term \(b/K\) for \(b>0\) or \(A/K^2\) for \(b=0<A\).
+If \(b=0\), positivity for arbitrarily large \(K\) requires
+\(A\ge0\). When both vanish we have \(H_0=1\), and the term
+\(fw_0\) in \eqref{eq:strip} gives a positive drift asymptotic
+to \(K^{-3}\). The section coordinates \(W_-/\mu^2,z\) are regular
+in the scaled chart for these fixed \(K,M_0\).
+
+To estimate the return from \(M_0\), we use \eqref{eq:outward}
+with initial abscissa \(\mu M_0\) and variable initial height
+\(z/M_0^2\). For large \(M_0\) the same strip and derivative
+bounds used in \eqref{eq:topsmall} apply. Hence the derivative
+of the abscissa \(R\) at \(y=1\) with respect to the scaled
+ordinate at \(M_0\) is negative. Its absolute value and reciprocal,
+and the second derivative in absolute value, are bounded by powers
+of \(1/\mu\). Indeed the first variation in the initial height
+is between \((\mu M_0/\eta)^3\) and \(\mu M_0/\eta\), and the
+second variation has bounded ratio to the first by integration
+of \(Q_{zz}\) times the first variation. The remaining transition
+to \(y=1\) is regular, with \(R\to\exp(1)\).
+
+Since \(s_-/\mathfrak B\to R\) in \(C^2\) near \(R=\exp(1)\)
+by Lemma~\ref{lem:top}, the same derivative bounds hold with
+\(\log s_-\) in place of \(R\). The next map is strongly
+contracting. In fact, for every fixed \(m>0\),
+\[
+ \left|\frac{d(F_-(s_-)/\mu^2)}{d\log s_-}\right|
+    =\frac{F_-(s_-)}{\mu^2\widetilde D_-(s_-)}
+    =\exp(-I_-(s_-)+o(I_-(s_-)))=o(\mu^m)
+\]
+by \eqref{eq:modified} and \eqref{eq:predominance}.
+The bounded forward derivative in the last alternative of
+Lemma~\ref{lem:turn} would therefore give a multiplier tending
+to zero.
+
+Thus every nonattracting sequence has a subsequence with one of
+two limits,
+\begin{align}
+ &H_0=0,\quad b>0,\quad A>0
+          &&\text{(passage by a saddle)},                 \label{eq:centralsaddle}\\
+ &H_0=b=0,\quad A=1
+          &&\text{(two passages along the line)}.         \label{eq:centralregular}
+\end{align}
+In both cases \(s_-\gtrsim\mathfrak B\). In the first this follows
+from \(R\to\exp(1)\), and in the second from
+\eqref{eq:topfinite}--\eqref{eq:topsmall}. Hence, writing
+\(I=I_-(s_-)\), we have
+\begin{equation}\label{eq:flatcentral}
+                 \eps I\longrightarrow\infty
+\end{equation}
+by Lemma~\ref{lem:top} and \eqref{eq:predominance}.

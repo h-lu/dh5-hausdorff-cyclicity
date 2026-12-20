@@ -1,0 +1,521 @@
+\section{The return through infinity when \texorpdfstring{\(q=0\)}{q = 0}}\label{sec:infinity}
+
+Here \(G\to0\) and \(H\to s\). We follow the orbit from the
+right end of the equator, across the vertical direction, to the
+left end and back through the finite plane. The finite part
+contracts by a factor at most of order \(\exp(-\pi/\eps)\).
+We seek the circumstances in which the passage at infinity
+can undo this contraction.
+
+\subsection{The limiting radial graphs}
+In \eqref{eq:slope} the right and left graphs have different
+limits. Indeed at the unique root \(s_0=o(1)\) of \(H\),
+\eqref{eq:tangent} and \eqref{eq:bounds} give
+\(U(s_0)\to1,\ V(s_0)\to0\). The limiting graphs are locally
+uniform along a subsequence and have the form
+\begin{equation}\label{eq:gaugelimits}
+ U_0(s)=(1-s)_+,\quad V_0(s)=
+ \begin{cases}
+ 0 & s\le l_0,\\
+ s-1+(1-l_0)\exp(l_0-s)&s>l_0.
+ \end{cases}
+\end{equation}
+Here \(0\le l_0\le1\). In fact, where positive the limits satisfy \(U_0'=-U_0-s\),
+\(V_0'=s-V_0\). The first is nonincreasing and the second
+nondecreasing by \eqref{eq:bounds}. For fixed \(s>1\),
+\(G(s)>0\) eventually by Lemma~\ref{lem:roots}, and
+\(V'=V(P-m_1V)/(MV-G)\le1+o(1)\) gives \(V_0(s)\ge s-1\).
+This proves \eqref{eq:gaugelimits}.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/slopes}
+\caption{The limiting graphs \eqref{eq:gaugelimits} for \(l_0=1/2\).
+The two horizontal axes represent opposite rays. Arrows show the
+order of increasing slope on an orbit before the limit.}
+\label{fig:slopes}
+\end{figure}
+
+Figure~\ref{fig:slopes} explains the two cuts in the orbit. The
+slope travels from right \(s=-N\) to right \(s=N\), then from
+left \(s=-N\) to left \(s=N\), for large fixed \(N\).
+The upper vertical ray joins right \(+\infty\) to left \(-\infty\).
+The lower vertical ray joins left \(+\infty\) to right \(-\infty\).
+The zero portions of \eqref{eq:gaugelimits} belong to the upper
+passage.
+
+\subsection{The contraction on the lower passage}
+Let \(T\) take \(V(N)\) to \(U(-N)\) across the lower vertical
+ray. The estimate below is uniform even when there is no prescribed
+positive lower bound on the speed through this part of the orbit.
+
+\begin{lemma}\label{lem:bottom}
+For all sufficiently large fixed \(N\), if a marked orbit exists,
+\(T\) is defined on a fixed interval containing all limiting inputs
+in \eqref{eq:gaugelimits} in its interior. On this interval
+\[
+  T=N+1+o(1),\qquad 0<T'\lesssim \exp(-\pi/\eps),
+                      \qquad T''/T'=o(1).
+\]
+\end{lemma}
+
+\begin{proof}
+Put \(t=X/Y,\ w=-1/Y,\ \sigma=-t\) and
+\(G_b(t)=a_0t^3+a_1t^2+a_2t+\delta\). The equations become
+\begin{equation}\label{eq:bottom}
+ \begin{aligned}
+ \dot\sigma&=D_b=t^2+e-G_b(t)/w,\\
+ \dot w&=f_b=-(1+t)w+1+a_2+a_1t+a_0t^2 .
+ \end{aligned}
+\end{equation}
+We go from \(t=1/N\) to \(-1/N\), multiplying the endpoint
+\(w\)'s by \(N\) to get the two section coordinates.
+On \(|t|\le1/N\), \(G_b>0\) since it has no zero there by
+Lemma~\ref{lem:roots} and \(G_b(0)=\delta>0\).
+The strip \(3/4\le w\le5/4\) is inward pointing on its
+horizontal sides.
+
+Write \(v=f_b/D_b=dw/d\sigma\) while \(D_b>0\).
+The initial limiting \(w\)'s are
+\(1-1/N+(1-l_0)\exp(l_0-N)/N\). At these inputs \(D_b\to1/N^2\)
+and \(v=1+O(N\exp(-N))+o(1)\). Fix a slightly larger interval
+of inputs with \(0<v<2\). In physical time
+\begin{equation}\label{eq:trap}
+ \dot v=(f_b)_\sigma+\big((f_b)_w-(D_b)_\sigma\big)v
+                   -(D_b)_w v^2,\qquad
+ (\log D_b)^{\boldsymbol{\cdot}}=(D_b)_\sigma+(D_b)_w v .
+\end{equation}
+The first equation points inward at \(0,2\) since
+\((f_b)_\sigma=w+o(1)\), \((f_b)_w=-1-t\),
+\((D_b)_\sigma=O(1/N)+o(1)\) and \(0<(D_b)_w=o(1)\).
+The second keeps \(D_b\) positive at finite times and gives
+\(|(\log D_b)^{\boldsymbol{\cdot}}|\le1/4\).
+
+To exclude an infinite delay let \(w_f(t)\) solve \(f_b=0\).
+On the given cycle \(D_b>0\) by the angular motion and \(v>0\)
+by \eqref{eq:trap}. Hence \(w<w_f(t)\), and \(D_b(t,w_f(t))>0\)
+throughout the strip of \(t\)-values. For any of the inputs a
+failure to cross would give a limiting \(t,w\), by monotonicity.
+Both velocities would vanish, a contradiction. At the output
+\(T\to N+1\) by \eqref{eq:gaugelimits} on the given cycle and
+the derivative bound that follows.
+
+In the scalar equation \(w_\sigma=F_b=f_b/D_b\),
+\[
+ (F_b)_w=\frac{-(1+t)-v(D_b)_w}{D_b},\qquad
+ (F_b)_{ww}=-\frac{2(F_b)_w(D_b)_w+v(D_b)_{ww}}{D_b}.
+\]
+Integrating the first identity gives
+\[
+ \log T'\le -\int_{-1/N}^{1/N}\frac{1+t}{t^2+e}\dd t
+                  \le -\pi/\eps+2N .
+\]
+For the logarithmic derivative of \(T'\) integrate
+\((F_b)_{ww}\) times the first variation in \(d\sigma\), up
+to the constant input scaling. At elapsed time \(u\) the variation
+is at most \(\exp(-u/2)\), \(D_b^{-1}\lesssim\exp(u/4)\)
+by \eqref{eq:trap}, and
+\(D_b|(F_b)_{ww}|\lesssim\|G_b\|_\infty(1+D_b^{-1})\).
+Integration in physical time gives \(O(\|G_b\|_\infty)=o(1)\).
+\end{proof}
+\subsection{Phases at the two ends of the equator}\label{sec:phases0}
+We have bounded the contraction on the lower passage. The upper
+passage must compensate for it if the orbit is nonattracting.
+Near either end of the equator, the coordinate \(\log|u|\)
+measures the change of scale and can serve as time. By
+\eqref{eq:gaugelimits} the zero sets of \(U_0,V_0\) are
+\([1,\infty)\) and \((-\infty,l_0]\), respectively. On the left
+we must allow \(0\le l_0\le1\), including \(l_0=1\).
+
+On the right we stop at a small fixed \(u=u_*>0\) near \(s=1\).
+In time \(-\log u\) the equations are
+\[
+ \frac{ds}{d(-\log u)}=\frac{G+Mu}{P+m_1u}=g(s)+O(u),
+                   \qquad g(s)=G(s)/P(s).
+\]
+On a fixed positive slope interval containing \([1,3]\), \(g\)
+and its derivatives tend uniformly to zero. Lemma~\ref{lem:phase}
+gives a phase \(S=s+O(u)\) with
+\begin{equation}\label{eq:phaseg}
+                        dS/d\log |u|=-g(S).
+\end{equation}
+We will no longer need the reciprocal radius of
+\eqref{eq:polar}. From here through Section~\ref{sec:cubic},
+\(r=S(s,u_*)\) denotes the \emph{right phase}. It increases
+with \(s\) since \(S_s=1+O(u_*)\). The transition from \(U(-N)\)
+to \(r\) is regular with positive limiting derivative.
+At the limit it is given by
+\begin{equation}\label{eq:rightreg}
+                   U(-N)=N+1+(r-1)\exp(r+N).
+\end{equation}
+Indeed, at \(G=0,\ e=0\) the graph solves \(U'=-s-U\)
+and the phase is its endpoint at \(U=0\). In particular \(r\to1\)
+on the selected cycles.
+
+On the left write \(v=-u>0\). A different scale is needed near
+\(s=0\). Put
+\begin{equation}\label{eq:scale0}
+                     \mu=\max(|a_1|,\sqrt{|a_0|}).
+\end{equation}
+We have \(\mu>0\) eventually. Otherwise for small fixed \(\eta>0\),
+\(|G(-t)|=o(1)t^2\) on \([0,\eta]\). Starting at \(t=\eta\)
+where \(V(-\eta)=o(1)\), compare \(V(-t)\) with \(t^2/8\)
+in decreasing \(t\). At equality its derivative in \(t\) is
+\[
+ \frac{V(-t)(m_1(-t)V(-t)-P(-t))}{M(-t)V(-t)-G(-t)}
+ \ge (1-o(1))t>t/4.
+\]
+Thus \(V(0)=0\), an impossibility.
+
+For \(K\mu/2\le |s|\le3\) with \(K\) large, set \(w=v/s^2\).
+In the clock \(\log v\),
+\begin{equation}\label{eq:leftphase}
+ \frac{d\log|s|}{d\log v}
+    =F_1=\frac{Mw-G(s)/s^2}{1-\delta s-m_1s w},\qquad
+ \frac{dw}{d\log v}=w(1-2F_1).
+\end{equation}
+At \(w=0\) the first velocity and its derivatives in \(\log|s|\)
+are small. For example,
+\[
+      G(s)/s^2=K^{-2}(K^2 a_0/s^2)+K^{-1}(K a_1/s)+a_2+\delta s .
+\]
+Thus we can use
+\(s,K a_1/s,K^2a_0/s^2\) as bounded base variables in
+Lemma~\ref{lem:phase}, with derivatives in \(\log|s|\) equal
+to the variables times \(1,-1,-2\), respectively. The small
+coefficients \(a_2,\delta,e\) can be held fixed or scaled
+as additional parameters. In decreasing \(\log v\), \(w\)
+contracts. We obtain \(S=s\exp(O(w))\) satisfying
+\eqref{eq:phaseg} for \(0\le w\le2\omega\), with fixed
+sufficiently small \(\omega>0\).
+
+On the section \(w=\omega,\ s>0\), denote the phase by \(l\)
+and write \(s=s_1(l)\) and \(v=b_1(l)=\omega s_1(l)^2\).
+The map \(s_1\) is increasing, since the derivative of
+\(\log S\) in \(\log s\) at fixed \(w\) is \(1+O(w)\). We have
+\begin{equation}\label{eq:leftb}
+ b_1(l)\asymp l^2,\qquad
+ |\partial_l^j\log b_1(l)|\lesssim l^{-j}\quad (j=1,2).
+\end{equation}
+If \(l\to0,\ l/\mu\to\infty\), all three base variables at
+this section tend to zero, as do their first two derivatives
+in \(\log s\). In the limit \eqref{eq:leftphase} gives
+\(d\log s/dw=1/(1-2w)\). The phase at \(w=0\) is the actual
+slope there. Integrating from \(w=0\) to \(\omega\) gives
+\begin{equation}\label{eq:s1}
+ s_1(l)/l\longrightarrow(1-2\omega)^{-1/2}
+\end{equation}
+with the first two derivatives of the ratio in \(\log l\)
+tending to zero. This follows by implicit differentiation
+of the \(C^3\) change of phase in the bounded base variables.
+
+\subsection{Arrival at the horizontal direction}\label{sec:arrival}
+We next estimate the incoming height \(v_-=V(-K\mu)\) on the
+left. We use the derivative \(\Dt_r=g(r)\partial_r\). It
+differentiates in the time of the projected equation and avoids
+dividing errors by an arbitrarily small \(G(r)\).
+
+\begin{lemma}\label{lem:arrival}
+Take a subsequence with \(a_0/\mu^2\to a,\ a_1/\mu\to b\).
+Then \(b\ge0\), and \(a=-1\) if \(b=0\).
+For every sufficiently large fixed \(K\),
+\(G>0\) on \([r,\infty)\) and \(G<0\) on
+\((-\infty,-K\mu]\). At the selected orbit
+\begin{align}
+ v_-/\mu^2&=o\big((\mu G(r))^j\big) \quad (j>0),\label{eq:incoming}\\
+ \log(u_*/v_-)&=
+ \lim_{R\to\infty}\left(\int_r^R+\int_{-R}^{-K\mu}\right)
+                  \frac{P}{G}\dd s+\mathcal E_-(r),\label{eq:incomingint}\\
+ \Dt_r^i\mathcal E_-&=o(G(r)^j)
+       \quad(0\le i\le2,\ j>0).\nonumber
+\end{align}
+The derivatives refer to the local transition near the orbit
+for each field.
+\end{lemma}
+
+\begin{proof}
+Put \(\rho=\max(|a_0|,|a_1|,|a_2|,\delta)\).
+Choose fixed cuts \(s_R\in(2,5/2)\), \(s_L\in(-2,-1)\)
+away from the zeros of a nonzero limiting polynomial of
+\(G/\rho\). Thus \(|G|\gtrsim\rho\) near both cuts.
+
+\topic{Passage across the vertical}
+On the intervening upper arc in the \((X,Y)\)-plane, with polar
+angle \(\theta\), the inverse radius \(n=|u\cos\theta|\)
+is uniformly \(o(1)\). Indeed \(U(s_R),V(s_L)\to0\) by
+\eqref{eq:gaugelimits}. The slope bounds \eqref{eq:bounds}
+then control the quotients by \(\sqrt{1+s^2}\) on both tails.
+The homogeneous radial velocity on the unit circle tends to
+\(\sin\theta\), strictly positive there, and the homogeneous angular
+velocity is \(\cos^3\theta\,G(\tan\theta)\). In time \(-\log n\)
+the angular equation is the quotient of these two velocities
+(angular over radial), plus a smooth \(O(n)\) term. Its restriction
+to \(n=0\) is \(O(\rho)\) with derivatives. Lemma~\ref{lem:phase}
+gives a projected angle equal to \(\theta+O(n)\) that follows
+this restriction exactly.
+
+On the right the projected slope travels from \(r\) to
+\(s_R+o(1)\) in decreasing \(\log u\). On the polar arc
+the projected angle increases between the two cuts up to
+\(o(1)\) changes of the endpoints. On the negative left side
+\(v\) decreases in forward time and \(w\) stays small by
+\eqref{eq:leftphase}, so the projected slope increases up to
+\(-K\mu(1+o(1))\). The scalar projected velocities cannot vanish
+on the intervals traversed. Since the signs agree near the cuts,
+we obtain \(G>0\) from \(r\) to \(+\infty\) and \(G<0\) from
+\(-\infty\) to \(-2K\mu\). Using any large fixed \(K\) gives
+\(a-bt\le0\) for all sufficiently large fixed \(t\).
+As \(\max(|a|,|b|)=1\), this proves the claimed alternatives.
+In particular \(a-bK<0\) for large \(K\), giving the stated
+sign up to the last cut and \(|G(-K\mu)|\asymp\mu^2\).
+
+\topic{Size of the incoming height}
+The decrease of \(\log u\) up to \(s_R\) is the integral of
+\(P/G\) between the corresponding phases by \eqref{eq:phaseg}.
+On a fixed interval just after \(r\), \(P\) is bounded below
+and \(G(s)\le G(r)+C\rho(s-r)\). Thus this decrease is at least
+\[
+                   \frac c\rho\log(1+c'\rho/G(r)).
+\]
+Since \(0<G(r)/\rho\le C\), the logarithm is bounded below by
+a positive constant times \(1+|\log(G(r)/\rho)|\).
+The decrease therefore dominates \(1+|\log G(r)|+|\log\rho|\)
+by a factor tending to infinity. The inverse radius continues
+to decrease through the polar arc. Finally on \(\sqrt\mu\le |S|\le |s_L|/2\)
+the velocity \(d\log|S|/d\log v\) tends uniformly to zero.
+The decrease of \(\log v\) there dominates \(|\log\mu|\)
+by a factor tending to infinity. This proves \eqref{eq:incoming}.
+
+\topic{Matching the clocks}
+On the projected polar arc, now with \(s\) the tangent of the
+projected angle \(\chi\), we have
+\[
+               d\log n=-(P/G)\dd s+d\log|\cos\chi|.
+\]
+Indeed the homogeneous radial and angular components are
+\(\cos^3\chi\,((1+s^2)P+sG)\) and \(\cos^3\chi\,G\).
+Their ratio times \(d\chi\) gives \((P/G+s/(1+s^2))\dd s\).
+The singular terms cancel at the vertical. With symmetric cuts
+\(s=\pm R\) the two logarithms of the cosine cancel there as
+well. At either fixed cut replacing a phase by the actual slope
+in the primitive of \(P/G\) costs \(O(n/\rho)\), and the logarithm
+of the cosine contributes an \(O(n)\) error after conversion to
+\(\log|u|\). At the last cut the phase differs from \(-K\mu\)
+by \(O(\mu v_-/\mu^2)\), so the cost is \(O(v_-/\mu^2)\).
+
+For the differentiated bounds, at a fixed cut each such error,
+as a function of \(\log n\), has first and second derivatives
+\(O(n/\rho)\). This follows from the \(C^3\) bounds on the phases and
+the \(C^2\) bound on \(\rho P/G\) near the cut. At the last
+cut the same argument in \(s/\mu,v/\mu^2\) gives
+\(O(v_-/\mu^2)\) in \(\log v_-\). To see how the errors
+propagate, let \(z_1,z_2,z_3\) be the log heights at the three
+cuts and \(z_0\) a primitive of \(P/G\) at \(r\). Each relation
+takes the form
+\[
+        z_i+E_i(z_i)=z_{i-1}+\widetilde E_{i-1}(z_{i-1})+C_i,
+                  \qquad 1\le i\le3 ,
+\]
+where \(C_i\) is fixed for each field, \(\widetilde E_0=0\),
+and the other errors have the bounds just obtained.
+Since \(\Dt_r z_0=1\) and \(1+E_i'=1+o(1)\), successive
+implicit differentiation gives bounded first and second
+\(\Dt_r\) derivatives of the three log heights. Combining
+these bounds with the decreases of height proves
+\eqref{eq:incomingint}.
+\end{proof}
+\subsection{Which orbits can fail to attract?}\label{sec:turn0}
+We use the small incoming height to discard turns at which too
+little expansion is possible. On the left multiply the equations
+by \(v>0\), then put \(s=\mu t,\ v=\mu^2 z\) and divide the
+new field by \(\mu\). We obtain
+\[
+ t'=M(\mu t)z-G(\mu t)/\mu^2,\qquad
+ z'=z\big(P(\mu t)/\mu-\mu m_1(\mu t)z\big).
+\]
+The limit is \eqref{eq:turn} with \(A=-a,\ H_0=0\) and \(b\)
+as in Lemma~\ref{lem:arrival}. The graphs are convex and locally
+bounded. Indeed they start small at any sufficiently negative
+fixed \(-K\). Where \(z\) is large on a bounded \(t\)-interval,
+\(t'\ge z/2\) and \(dz/dt\) is bounded above. We can therefore
+take locally uniform limits, zero far to the left by
+\eqref{eq:incoming}.
+
+Suppose \(b>0\). Use a large fixed \(T_0>0\) for which
+\(1/4<Z(T_0)/T_0^2<3/4\) in Lemma~\ref{lem:turn}.
+The transition derivative from \(-K\) to \(T_0\) is bounded in
+the last case of that lemma. In the saddle case the incoming
+stable branch lies \emph{exactly} on \(z=0\), an invariant axis
+also before taking the limit. Lemma~\ref{lem:saddle} bounds
+the derivative by \(C(v_-/\mu^2)^{\nu-1}\) with \(\nu\) bounded
+away from zero. Since \(|\partial_r\log v_-|\lesssim1/G(r)\)
+by \eqref{eq:incomingint}, we obtain
+\[
+   |\partial_r z(T_0)|\lesssim
+        \frac{(v_-/\mu^2)^{\min(1,\nu)}}{G(r)} ,
+\]
+taking \(\nu=1\) in the bounded case. By \eqref{eq:incoming}
+this is smaller than every positive power of \(\mu\).
+
+From \(s=T_0\mu\) up to small fixed positive \(s\) we use
+\begin{equation}\label{eq:wout}
+ \frac{dw}{d\log s}=
+       \frac{P/s-m_1s w}{M-G/(s^2 w)}-2w .
+\end{equation}
+On \(1/5\le w\le4/5\) this is as close in \(C^1\) to
+\(1-2w\) as desired by taking \(T_0\) large and the final
+\(s\) small. The strip is invariant and the variation grows at
+most polynomially in \(1/\mu\). The remaining passage to \(N\)
+is regular, since the limiting solution of \(V'=s-V\) started
+at positive \(s,V\) stays positive. Lemma~\ref{lem:bottom}
+and \eqref{eq:rightreg} now give a multiplier tending to zero.
+
+Consequently for a nonattracting orbit only the first case of
+Lemma~\ref{lem:turn} remains. We have
+\begin{equation}\label{eq:regular0}
+                       a_0=-\mu^2,\qquad a_1=o(\mu).
+\end{equation}
+The passage from \(-K\) to \(K\) is regular along \(z=0\).
+For the actual field the equation linearized there is
+\(d\log v/ds=-P/G\). Smooth dependence of the scaled passage
+gives the change of \(\log v\) as
+\(-\int_{-K\mu}^{K\mu}P/G\dd s+O(v_-/\mu^2)\).
+The error has the same bound after two \(\Dt_r\) derivatives
+by Lemma~\ref{lem:arrival} and the smooth Taylor remainder.
+At \(K\mu\) we can again use \eqref{eq:phaseg}, at the same cost
+for replacing the actual slope by the phase.
+
+The orbit exits through \(w=\omega\) with phase \(l\) satisfying
+\(l/\mu\to\infty\). In fact \(w\to0\) at each fixed positive
+\(t\), whereas \(V(2)\ge1-o(1)\). Equation \eqref{eq:leftphase}
+gives transversality and uniqueness of the crossing in this chart.
+If the exit slope has positive limit, continuation in the limiting
+equation \(V'=s-V\) back to \(V=0\) identifies the limiting phase
+with \(l_0\) in \eqref{eq:gaugelimits}. If the slope tends to
+zero, so does \(l\). Thus \(l\le1+o(1)\). The increasing projected
+slope must have \(G<0\) up to \(l\), including the central part
+by \eqref{eq:regular0}. Together with Lemma~\ref{lem:arrival}
+this yields
+\begin{equation}\label{eq:exterior}
+        0<l<r,\qquad G<0\ \text{on }(-\infty,l],\qquad
+                         G>0\ \text{on }[r,\infty).
+\end{equation}
+Keeping the exact phase at exit, the integral relation is now
+\begin{equation}\label{eq:match}
+ \begin{aligned}
+ I(r,l)&=\lim_{R\to\infty}\left(\int_r^R+\int_{-R}^l\right)
+          \frac{P}{G}\dd s=\log\frac{u_*}{b_1(l)}+\mathcal E(r),\\
+ \Dt_r^i\mathcal E&=o(G(r)^j)\qquad (0\le i\le2,\ j>0).
+ \end{aligned}
+\end{equation}
+In particular we never divide a section error by \(G(l)\) at
+the actual exit.
+\subsection{Two maps between the same sections}\label{sec:twomaps}
+The phase \(l\) increases outwards on the left exit.
+Just past the crossing, \(V(s)>\omega s^2\) by
+\eqref{eq:leftphase}, so the section has smaller reciprocal
+radius than the orbit. There are two ways to assign
+a right phase to \(l\). Follow the finite part forwards to
+\(r=\mapB(l)\), or follow the upper arc backwards to
+\(r=\mapR(l)\). The finite map is defined also at nearby phases
+beyond the selected orbit. The inverse upper map need only be
+defined locally. Both decrease. For \(\mapR\) this follows by
+differentiating \eqref{eq:match}, which gives
+\begin{equation}\label{eq:upperder}
+ \mapR'(l)=\frac{g(r)}{g(l)}
+       \frac{1+g(l)(\log b_1)'(l)}{1+g(r)\mathcal E'(r)}
+          =\frac{g(r)}{g(l)}(1+o(1))<0 .
+\end{equation}
+Here \(G(l)=o(l^2),\ G'(l)=o(l)\) by \eqref{eq:regular0} and
+\(l/\mu\to\infty\). For the finite map we need one further derivative.
+
+\begin{lemma}\label{lem:B}
+At the exit phases just obtained, and throughout the interval
+from such a phase to a neighborhood of \(1\), the finite map satisfies
+\begin{equation}\label{eq:Bder}
+  0<-\mapB'(l)\lesssim\exp(-\pi/\eps)\sqrt l,\qquad
+           \frac{\mapB''}{\mapB'}=\frac{1+l+o(1)}l .
+\end{equation}
+There are constants \(k_\eps>0\) depending on the field such that
+\(-\mapB'(l)/k_\eps\to l\exp(l)\) on compact positive phase intervals
+up to \(1\), and \(-\mapB'(l)/k_\eps\lesssim\sqrt l\) throughout.
+\end{lemma}
+
+\begin{proof}
+The map factors through the outgoing left graph up to \(N\),
+the lower map \(T\), and the regular map in \eqref{eq:rightreg}.
+Away from zero the first map converges in \(C^2\) to
+\(N-1+(1-l)\exp(l-N)\), by following the limiting graph from
+its phase. This also holds slightly beyond \(1\). Its values
+remain in the input interval of Lemma~\ref{lem:bottom}.
+By that lemma \(T'\) is asymptotically constant in relative
+error on the interval. The derivative of the last map converges
+to a positive constant on the shrinking range of \(T\). This
+proves the result away from zero, with \(k_\eps\) given by these
+two derivative factors at \(l=1\) times \(\exp(-N)\).
+
+When \(l\to0\), write the outgoing graph as \(V(s;l)\).
+By \eqref{eq:wout} on the strip \(\omega/2\le w\le1\),
+\(V\asymp s^2\) from \(s_1(l)\) up to small fixed \(s>0\).
+In particular its limit is positive there, and by the upper
+bound \(V\lesssim s^2\) the limiting graph starts at zero.
+The continuation to \(N\) is regular with the required limiting
+input to \(T\). Its equation \(V'=F_2(s,V)\) gives
+\[
+ F_2=-\frac{m_1 V}{M}+\frac{VH}{M(MV-G)},\qquad
+ (F_2)_V=-\frac{m_1}M-\frac{HG}{M(MV-G)^2}.
+\]
+Writing \(s_1=s_1(l)\), the derivative at fixed \(s\) is
+\begin{equation}\label{eq:outvar}
+ \partial_l V(s;l)=
+ [2\omega s_1-F_2(s_1,\omega s_1^2)]s_1'
+        \exp\left(\int_{s_1}^s(F_2)_V\dd s\right).
+\end{equation}
+By \eqref{eq:s1} the prefactor is \(-l(1+o(1))\) with logarithmic
+derivative \((1+o(1))/l\). Indeed \(F_2(s_1,\omega s_1^2)/s_1\to1\)
+also with its derivative in \(\log l\) tending to zero.
+
+On the small interval \(G=o(s^2),\ H=O(s)\) uniformly. Thus
+\((F_2)_V=O(1)+o(1)/s\), \((F_2)_{VV}=o(1)/s^3\).
+It follows from \eqref{eq:outvar} that
+\(|\partial_l V(s;l)|\lesssim l(s/s_1)^{1/2}\).
+The derivative of the exponent in \eqref{eq:outvar} is \(o(1)/l\):
+the moving endpoint contributes \(o(1)/l\), and for the integrand
+we use
+\[
+   \int_{s_1}^{\text{const}} o(1)s^{-3}\,l(s/s_1)^{1/2}\dd s
+                          =o(1)/l .
+\]
+The remaining fixed interval contributes \(O(\sqrt l)\).
+Composition with the last two maps now gives \eqref{eq:Bder}
+and the normalized bound.
+\end{proof}
+
+From the left exit the orbit crosses the lower vertical ray
+first, then the upper one on the way back. Thus the return in
+the outward coordinate \(l\) is \(\Pi=\mapR^{-1}\circ\mapB\).
+Since \(\mapR\) decreases,
+\[
+       \sgn(\Pi(l)-l)=\sgn(\mapR(l)-\mapB(l)),\qquad
+       \Pi'(l)=\frac{\mapB'(l)}{\mapR'(l)}
+                     \quad\text{if }\Pi(l)=l.
+\]
+Here and in
+Section~\ref{sec:comparison} the comparisons use only the germ
+of the first return at the selected orbit. The arcs cut from that
+orbit cover it once in their cyclic order. For each fixed field
+take short transverse segments at the cuts. A flow box at the
+starting point excludes immediate returns, and the compact
+remainder of the orbit stays away from a sufficiently short
+starting segment. By continuous dependence the same holds for
+nearby inputs up to the final passage through the flow box.
+
+For a nonattracting orbit \(\Pi'(l)\ge1\). By \eqref{eq:upperder}
+and \eqref{eq:Bder},
+\begin{equation}\label{eq:badder}
+ \frac{G(r)}{|G(l)|}\frac{P(l)}{P(r)}
+       \le (1+o(1))|\mapB'(l)|
+       \lesssim \exp(-\pi/\eps)\sqrt l .
+\end{equation}
+This controls the right phase. We still have to identify the
+nearby invariant line and determine the curvature of the return.
