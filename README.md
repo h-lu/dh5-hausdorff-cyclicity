@@ -28,3 +28,17 @@ python3 -B check_charts.py
 ```
 
 The build writes `rebuilt/dh5.pdf` and recomputes 128 symbolic identities. The separate chart check verifies 27 identities.
+
+
+## Lean formalization
+
+[![Lean verification](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml)
+
+**12/12 main targets proved.** The sharp cyclicity two for the full compactified DH₅ graphic and the supporting estimates. The exact proof declarations have been checked locally using Lean checker, Con-Ron and NanoDa, with only the three standard Lean axioms.
+
+- [Lean source and reproduction guide](formalization/README.md)
+- [Exact proof-source manifest](formalization/PROOF-SOURCES.sha256)
+- [Formalization metadata](formalization/formalization.yaml)
+- [Continuous integration](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml)
+
+Original Lean source is released under Apache-2.0; the original paper and other assets retain their existing terms.

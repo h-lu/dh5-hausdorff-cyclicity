@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DH5.theoremA",
+    "DH5.theoremB",
+    "DH5.periodic_disk",
+    "DH5.localization",
+    "DH5.focus_normalization",
+    "DH5.projective_roots",
+    "DH5.line_tests",
+    "DH5.interval_bound",
+    "DH5.spectral_bound",
+    "DH5.interior_attraction",
+    "DH5.attainment",
+    "DH5.seven_parameters"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

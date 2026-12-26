@@ -1,0 +1,9 @@
+# Attribution and license scope
+
+The [Apache License 2.0](LICENSE) covers this Lean code project and the accompanying original tooling and documentation. The [paper](https://github.com/h-lu/dh5-hausdorff-cyclicity/tree/548d6dd4af26faaac3f62db82a60807020345ced), its original source tree and reproduction data retain their existing terms. This project contains identifiers and checksums for those inputs.
+
+* Haibo Lu's I41 code, revision `4752d234a42d9d08e3f96ea16058670a4a50d871`, and DRR code, revision `ea1bd95b09e4c5448e04f33e7c0db773d3019e70`, are used under their [Apache-2.0 license](sources/licenses/registered-Apache-2.0.txt). I41.PalomarDefinitions has been shortened after the planar definitions and its introductory comment has been changed. The standalone Challenge and Smoke.Challenge reproduce that adapted prefix. The other files listed for these two projects in [the source inventory](sources/vendor.json) retain their original bytes and source annotations.
+* The files under `vendor/FourCycles/` are copyright (C) 2026 by Alex Gerko. They retain the [original 0BSD terms](sources/licenses/FourCycles-0BSD.txt). The bounded-component definition of enclosure in Statement and Challenge follows FourCycles.Surrounds. The [reuse account](REUSE.md) identifies the original revision and the separate public carrier of this snapshot.
+* Lean and Mathlib are external dependencies. [License texts and notices](sources/licenses/) are included for reference. No tool binaries, cached objects or complete dependency repositories are distributed here. Registry JSON files in `sources/registry/` are public record snapshots retained as provenance evidence with their source identifiers. Palomar describes the registry data as [CC0](https://palomar-registry.org/llms.txt). No ownership of the underlying records is claimed.
+
+No git submodules, external proof binaries or unpublished results from other workspaces are required as mathematical input.

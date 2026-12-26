@@ -1,0 +1,89 @@
+version: v0.4
+project:
+  name: The Hausdorff cyclicity of DH₅ is two
+  description: 'The Lean formalization proves 12 frozen targets: the sharp Hausdorff
+    cyclicity two, fixed analytic-germ bound, trajectory localization and return-map
+    estimates, interior attraction, and the constructive coexistence and unfolding
+    results.'
+  authors:
+  - Haibo Lu
+  responsible_maintainers:
+  - Haibo Lu
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.DS
+  msc2020:
+  - 34C05
+  - 34C07
+  - 34C23
+sources:
+- title: The Hausdorff cyclicity of DH₅ is two
+  authors:
+  - Haibo Lu
+  type: paper
+  location: https://github.com/h-lu/dh5-hausdorff-cyclicity/blob/548d6dd4af26faaac3f62db82a60807020345ced/dh5.pdf
+  relationship: formalizes
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    models:
+    - GPT-6.3 Astra
+    tool_setup: Lean 4.36.0 and pinned Mathlib
+  notes: AI-assisted mathematical formalization, source development and computational
+    verification.
+review:
+  status: Local proof verification completed
+  notes: 12 target declarations proved and checked by Lean checker, Con-Ron and NanoDa.
+    The proof declarations use only propext, Quot.sound and Classical.choice.
+alignment:
+  statements:
+  - source: DH5.theoremA
+    lean: DH5.theoremA
+    module: Solution
+    status: proved
+  - source: DH5.theoremB
+    lean: DH5.theoremB
+    module: Solution
+    status: proved
+  - source: DH5.periodic_disk
+    lean: DH5.periodic_disk
+    module: Solution
+    status: proved
+  - source: DH5.localization
+    lean: DH5.localization
+    module: Solution
+    status: proved
+  - source: DH5.focus_normalization
+    lean: DH5.focus_normalization
+    module: Solution
+    status: proved
+  - source: DH5.projective_roots
+    lean: DH5.projective_roots
+    module: Solution
+    status: proved
+  - source: DH5.line_tests
+    lean: DH5.line_tests
+    module: Solution
+    status: proved
+  - source: DH5.interval_bound
+    lean: DH5.interval_bound
+    module: Solution
+    status: proved
+  - source: DH5.spectral_bound
+    lean: DH5.spectral_bound
+    module: Solution
+    status: proved
+  - source: DH5.interior_attraction
+    lean: DH5.interior_attraction
+    module: Solution
+    status: proved
+  - source: DH5.attainment
+    lean: DH5.attainment
+    module: Solution
+    status: proved
+  - source: DH5.seven_parameters
+    lean: DH5.seven_parameters
+    module: Solution
+    status: proved

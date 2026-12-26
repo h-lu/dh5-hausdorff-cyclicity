@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Smoke.Challenge",
+  "solution_module": "Smoke.Solution",
+  "theorem_names": ["DH5Smoke.interfaces"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
