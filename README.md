@@ -1,5 +1,9 @@
 # The Hausdorff cyclicity of DH₅ is two
 
+[![Lean verification](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/runs/52027036744)
+
+**Formalization scope:** Theorems A and B and ten supporting targets, including full compactified graphic cyclicity and attainment: 12/12 official pass. [official run](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/runs/52027036744).
+
 **Haibo Lu** · Shanghai Institute of Technology · 20 December 2026
 
 [Read the paper (PDF)](dh5.pdf) · [Download the LaTeX and reproduction package](dh5-source.zip)
@@ -32,7 +36,7 @@ The build writes `rebuilt/dh5.pdf` and recomputes 128 symbolic identities. The s
 
 ## Lean formalization
 
-[![Lean verification](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/dh5-hausdorff-cyclicity/actions/workflows/lean.yml)
+
 
 **12/12 main targets proved.** The sharp cyclicity two for the full compactified DH₅ graphic and the supporting estimates. The exact proof declarations have been checked locally using Lean checker, Con-Ron and NanoDa, with only the three standard Lean axioms.
 
